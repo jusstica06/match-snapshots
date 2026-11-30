@@ -78,5 +78,43 @@
         "statistics_players": true
       }
     }
+  },
+  "287": {
+    "id": 287,
+    "name": "Prva Liga",
+    "type": "League",
+    "logo": "https://media.api-sports.io/football/leagues/287.png",
+    "country": {
+      "name": "Serbia",
+      "code": "RS",
+      "flag": "https://media.api-sports.io/flags/rs.svg"
+    },
+    "season": 2026,
+    "seasons": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "coverage": {
+      "standings": true,
+      "players": true,
+      "topScorers": true,
+      "predictions": true,
+      "odds": true,
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": false,
+        "statistics_players": false
+      }
+    }
   }
 }
