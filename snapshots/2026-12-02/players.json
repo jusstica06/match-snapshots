@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-30T01:36:52.688Z",
+  "generatedAt": "2026-12-01T01:45:59.166Z",
   "totalTeams": 38,
   "totalLeagues": 5,
-  "teamsWithFallback": 18,
+  "teamsWithFallback": 17,
   "data": {
     "33": {
       "teamId": 33,
@@ -62,8 +62,8 @@
           "id": 18778,
           "name": "H. Barnes",
           "photo": "https://media.api-sports.io/football/players/18778.png",
-          "goals": 2,
-          "appearances": 3
+          "goals": 4,
+          "appearances": 12
         },
         "topAssist": {
           "id": 7318,
@@ -76,11 +76,19 @@
           "id": 19192,
           "name": "J. Ramsey",
           "photo": "https://media.api-sports.io/football/players/19192.png",
-          "yellowCards": 2,
+          "yellowCards": 3,
           "redCards": 1
         }
       },
-      "topScorers": [],
+      "topScorers": [
+        {
+          "id": 18778,
+          "name": "H. Barnes",
+          "photo": "https://media.api-sports.io/football/players/18778.png",
+          "goals": 4,
+          "appearances": 12
+        }
+      ],
       "topAssists": []
     },
     "35": {
@@ -95,21 +103,21 @@
           "name": "Evanilson",
           "photo": "https://media.api-sports.io/football/players/152856.png",
           "goals": 6,
-          "appearances": 11
+          "appearances": 12
         },
         "topAssist": {
           "id": 152856,
           "name": "Evanilson",
           "photo": "https://media.api-sports.io/football/players/152856.png",
-          "assists": 4,
-          "appearances": 11
+          "assists": 5,
+          "appearances": 12
         },
         "mostCards": {
-          "id": 18869,
-          "name": "A. Smith",
-          "photo": "https://media.api-sports.io/football/players/18869.png",
-          "yellowCards": 4,
-          "redCards": 0
+          "id": 792,
+          "name": "J. Kluivert",
+          "photo": "https://media.api-sports.io/football/players/792.png",
+          "yellowCards": 2,
+          "redCards": 1
         }
       },
       "topScorers": [
@@ -118,14 +126,14 @@
           "name": "Evanilson",
           "photo": "https://media.api-sports.io/football/players/152856.png",
           "goals": 6,
-          "appearances": 11
+          "appearances": 12
         },
         {
           "id": 19245,
           "name": "M. Tavernier",
           "photo": "https://media.api-sports.io/football/players/19245.png",
-          "goals": 5,
-          "appearances": 11
+          "goals": 6,
+          "appearances": 12
         }
       ],
       "topAssists": [
@@ -133,8 +141,8 @@
           "id": 152856,
           "name": "Evanilson",
           "photo": "https://media.api-sports.io/football/players/152856.png",
-          "assists": 4,
-          "appearances": 11
+          "assists": 5,
+          "appearances": 12
         }
       ]
     },
@@ -150,14 +158,14 @@
           "name": "A. Isak",
           "photo": "https://media.api-sports.io/football/players/2864.png",
           "goals": 7,
-          "appearances": 10
+          "appearances": 11
         },
         "topAssist": {
           "id": 203224,
           "name": "F. Wirtz",
           "photo": "https://media.api-sports.io/football/players/203224.png",
-          "assists": 4,
-          "appearances": 11
+          "assists": 5,
+          "appearances": 12
         },
         "mostCards": {
           "id": 6716,
@@ -173,7 +181,7 @@
           "name": "A. Isak",
           "photo": "https://media.api-sports.io/football/players/2864.png",
           "goals": 7,
-          "appearances": 10
+          "appearances": 11
         }
       ],
       "topAssists": [
@@ -181,15 +189,15 @@
           "id": 203224,
           "name": "F. Wirtz",
           "photo": "https://media.api-sports.io/football/players/203224.png",
-          "assists": 4,
-          "appearances": 11
+          "assists": 5,
+          "appearances": 12
         },
         {
           "id": 161904,
           "name": "B. Barcola",
           "photo": "https://media.api-sports.io/football/players/161904.png",
           "assists": 4,
-          "appearances": 9
+          "appearances": 10
         },
         {
           "id": 247,
@@ -211,8 +219,8 @@
           "id": 978,
           "name": "K. Havertz",
           "photo": "https://media.api-sports.io/football/players/978.png",
-          "goals": 1,
-          "appearances": 1
+          "goals": 4,
+          "appearances": 12
         },
         "topAssist": {
           "id": 2937,
@@ -229,7 +237,15 @@
           "redCards": 0
         }
       },
-      "topScorers": [],
+      "topScorers": [
+        {
+          "id": 978,
+          "name": "K. Havertz",
+          "photo": "https://media.api-sports.io/football/players/978.png",
+          "goals": 4,
+          "appearances": 12
+        }
+      ],
       "topAssists": [
         {
           "id": 2937,
@@ -252,7 +268,7 @@
           "name": "T. Barry",
           "photo": "https://media.api-sports.io/football/players/343684.png",
           "goals": 6,
-          "appearances": 11
+          "appearances": 12
         },
         "topAssist": {
           "id": 2165,
@@ -275,7 +291,7 @@
           "name": "T. Barry",
           "photo": "https://media.api-sports.io/football/players/343684.png",
           "goals": 6,
-          "appearances": 11
+          "appearances": 12
         }
       ],
       "topAssists": []
@@ -323,13 +339,6 @@
           "photo": "https://media.api-sports.io/football/players/19170.png",
           "goals": 5,
           "appearances": 12
-        },
-        {
-          "id": 1864,
-          "name": "Pedro Neto",
-          "photo": "https://media.api-sports.io/football/players/1864.png",
-          "goals": 3,
-          "appearances": 12
         }
       ],
       "topAssists": [
@@ -360,15 +369,15 @@
           "id": 1100,
           "name": "E. Haaland",
           "photo": "https://media.api-sports.io/football/players/1100.png",
-          "goals": 9,
-          "appearances": 11
+          "goals": 10,
+          "appearances": 12
         },
         "topAssist": {
-          "id": 19281,
-          "name": "A. Semenyo",
-          "photo": "https://media.api-sports.io/football/players/19281.png",
-          "assists": 3,
-          "appearances": 7
+          "id": 129033,
+          "name": "J. Gvardiol",
+          "photo": "https://media.api-sports.io/football/players/129033.png",
+          "assists": 4,
+          "appearances": 12
         },
         "mostCards": {
           "id": 631,
@@ -383,8 +392,8 @@
           "id": 1100,
           "name": "E. Haaland",
           "photo": "https://media.api-sports.io/football/players/1100.png",
-          "goals": 9,
-          "appearances": 11
+          "goals": 10,
+          "appearances": 12
         },
         {
           "id": 156477,
@@ -396,18 +405,18 @@
       ],
       "topAssists": [
         {
+          "id": 129033,
+          "name": "J. Gvardiol",
+          "photo": "https://media.api-sports.io/football/players/129033.png",
+          "assists": 4,
+          "appearances": 12
+        },
+        {
           "id": 19281,
           "name": "A. Semenyo",
           "photo": "https://media.api-sports.io/football/players/19281.png",
           "assists": 3,
           "appearances": 7
-        },
-        {
-          "id": 129033,
-          "name": "J. Gvardiol",
-          "photo": "https://media.api-sports.io/football/players/129033.png",
-          "assists": 3,
-          "appearances": 11
         }
       ]
     },
@@ -423,21 +432,21 @@
           "name": "P. Groß",
           "photo": "https://media.api-sports.io/football/players/18970.png",
           "goals": 4,
-          "appearances": 11
+          "appearances": 12
         },
         "topAssist": {
           "id": 18970,
           "name": "P. Groß",
           "photo": "https://media.api-sports.io/football/players/18970.png",
           "assists": 4,
-          "appearances": 11
+          "appearances": 12
         },
         "mostCards": {
-          "id": 204037,
-          "name": "Costinha",
-          "photo": "https://media.api-sports.io/football/players/204037.png",
-          "yellowCards": 3,
-          "redCards": 1
+          "id": 22160,
+          "name": "O. Boscagli",
+          "photo": "https://media.api-sports.io/football/players/22160.png",
+          "yellowCards": 5,
+          "redCards": 0
         }
       },
       "topScorers": [
@@ -446,14 +455,7 @@
           "name": "P. Groß",
           "photo": "https://media.api-sports.io/football/players/18970.png",
           "goals": 4,
-          "appearances": 11
-        },
-        {
-          "id": 392482,
-          "name": "C. Kostoulas",
-          "photo": "https://media.api-sports.io/football/players/392482.png",
-          "goals": 3,
-          "appearances": 11
+          "appearances": 12
         }
       ],
       "topAssists": [
@@ -462,14 +464,14 @@
           "name": "P. Groß",
           "photo": "https://media.api-sports.io/football/players/18970.png",
           "assists": 4,
-          "appearances": 11
+          "appearances": 12
         },
         {
           "id": 162007,
           "name": "M. De Cuyper",
           "photo": "https://media.api-sports.io/football/players/162007.png",
           "assists": 3,
-          "appearances": 11
+          "appearances": 12
         }
       ]
     },
@@ -492,7 +494,7 @@
           "name": "D. Kamada",
           "photo": "https://media.api-sports.io/football/players/2601.png",
           "assists": 3,
-          "appearances": 11
+          "appearances": 12
         },
         "mostCards": {
           "id": 184226,
@@ -509,7 +511,7 @@
           "name": "D. Kamada",
           "photo": "https://media.api-sports.io/football/players/2601.png",
           "assists": 3,
-          "appearances": 11
+          "appearances": 12
         }
       ]
     },
@@ -633,15 +635,15 @@
           "id": 19337,
           "name": "O. McBurnie",
           "photo": "https://media.api-sports.io/football/players/19337.png",
-          "goals": 4,
-          "appearances": 11
+          "goals": 5,
+          "appearances": 12
         },
         "topAssist": {
-          "id": 299923,
-          "name": "M. Belloumi",
-          "photo": "https://media.api-sports.io/football/players/299923.png",
+          "id": 19337,
+          "name": "O. McBurnie",
+          "photo": "https://media.api-sports.io/football/players/19337.png",
           "assists": 3,
-          "appearances": 10
+          "appearances": 12
         },
         "mostCards": {
           "id": 19666,
@@ -656,24 +658,31 @@
           "id": 19337,
           "name": "O. McBurnie",
           "photo": "https://media.api-sports.io/football/players/19337.png",
-          "goals": 4,
-          "appearances": 11
+          "goals": 5,
+          "appearances": 12
         },
         {
           "id": 299923,
           "name": "M. Belloumi",
           "photo": "https://media.api-sports.io/football/players/299923.png",
           "goals": 3,
-          "appearances": 10
+          "appearances": 11
         }
       ],
       "topAssists": [
+        {
+          "id": 19337,
+          "name": "O. McBurnie",
+          "photo": "https://media.api-sports.io/football/players/19337.png",
+          "assists": 3,
+          "appearances": 12
+        },
         {
           "id": 299923,
           "name": "M. Belloumi",
           "photo": "https://media.api-sports.io/football/players/299923.png",
           "assists": 3,
-          "appearances": 10
+          "appearances": 11
         }
       ]
     },
@@ -803,21 +812,21 @@
           "id": 454968,
           "name": "C. Durán",
           "photo": "https://media.api-sports.io/football/players/454968.png",
-          "goals": 8,
-          "appearances": 14
+          "goals": 9,
+          "appearances": 15
         },
         "topAssist": {
           "id": 454968,
           "name": "C. Durán",
           "photo": "https://media.api-sports.io/football/players/454968.png",
           "assists": 6,
-          "appearances": 14
+          "appearances": 15
         },
         "mostCards": {
           "id": 451314,
           "name": "Colby Donovan",
           "photo": "https://media.api-sports.io/football/players/451314.png",
-          "yellowCards": 4,
+          "yellowCards": 5,
           "redCards": 0
         }
       },
@@ -826,8 +835,8 @@
           "id": 454968,
           "name": "C. Durán",
           "photo": "https://media.api-sports.io/football/players/454968.png",
-          "goals": 8,
-          "appearances": 14
+          "goals": 9,
+          "appearances": 15
         },
         {
           "id": 48002,
@@ -843,14 +852,14 @@
           "name": "C. Durán",
           "photo": "https://media.api-sports.io/football/players/454968.png",
           "assists": 6,
-          "appearances": 14
+          "appearances": 15
         },
         {
           "id": 1117,
           "name": "K. Tierney",
           "photo": "https://media.api-sports.io/football/players/1117.png",
           "assists": 5,
-          "appearances": 12
+          "appearances": 13
         },
         {
           "id": 48002,
@@ -890,11 +899,11 @@
           "appearances": 6
         },
         "mostCards": {
-          "id": 64315,
-          "name": "J. Mulligan",
-          "photo": "https://media.api-sports.io/football/players/64315.png",
-          "yellowCards": 3,
-          "redCards": 0
+          "id": 408896,
+          "name": "J. Devaney",
+          "photo": "https://media.api-sports.io/football/players/408896.png",
+          "yellowCards": 0,
+          "redCards": 1
         }
       },
       "topScorers": [
@@ -1123,21 +1132,21 @@
           "id": 141994,
           "name": "Cláudio Braga",
           "photo": "https://media.api-sports.io/football/players/141994.png",
-          "goals": 7,
-          "appearances": 13
+          "goals": 8,
+          "appearances": 14
         },
         "topAssist": {
           "id": 125694,
           "name": "J. McPake",
           "photo": "https://media.api-sports.io/football/players/125694.png",
-          "assists": 7,
-          "appearances": 12
+          "assists": 8,
+          "appearances": 13
         },
         "mostCards": {
           "id": 44781,
           "name": "S. Findlay",
           "photo": "https://media.api-sports.io/football/players/44781.png",
-          "yellowCards": 0,
+          "yellowCards": 1,
           "redCards": 1
         }
       },
@@ -1146,8 +1155,8 @@
           "id": 141994,
           "name": "Cláudio Braga",
           "photo": "https://media.api-sports.io/football/players/141994.png",
-          "goals": 7,
-          "appearances": 13
+          "goals": 8,
+          "appearances": 14
         },
         {
           "id": 45155,
@@ -1160,15 +1169,15 @@
           "id": 125694,
           "name": "J. McPake",
           "photo": "https://media.api-sports.io/football/players/125694.png",
-          "goals": 3,
-          "appearances": 12
+          "goals": 4,
+          "appearances": 13
         },
         {
           "id": 503078,
           "name": "S. Kerjota",
           "photo": "https://media.api-sports.io/football/players/503078.png",
           "goals": 3,
-          "appearances": 13
+          "appearances": 14
         }
       ],
       "topAssists": [
@@ -1176,22 +1185,22 @@
           "id": 125694,
           "name": "J. McPake",
           "photo": "https://media.api-sports.io/football/players/125694.png",
-          "assists": 7,
-          "appearances": 12
+          "assists": 8,
+          "appearances": 13
         },
         {
           "id": 503078,
           "name": "S. Kerjota",
           "photo": "https://media.api-sports.io/football/players/503078.png",
-          "assists": 3,
-          "appearances": 13
+          "assists": 4,
+          "appearances": 14
         },
         {
           "id": 141994,
           "name": "Cláudio Braga",
           "photo": "https://media.api-sports.io/football/players/141994.png",
-          "assists": 2,
-          "appearances": 13
+          "assists": 3,
+          "appearances": 14
         }
       ]
     },
@@ -1257,9 +1266,9 @@
           "appearances": 14
         },
         "mostCards": {
-          "id": 19990,
-          "name": "D. Sterling",
-          "photo": "https://media.api-sports.io/football/players/19990.png",
+          "id": 2120,
+          "name": "N. Raskin",
+          "photo": "https://media.api-sports.io/football/players/2120.png",
           "yellowCards": 4,
           "redCards": 0
         }
@@ -1363,15 +1372,15 @@
           "id": 1496,
           "name": "Raphinha",
           "photo": "https://media.api-sports.io/football/players/1496.png",
-          "goals": 15,
-          "appearances": 12
+          "goals": 18,
+          "appearances": 13
         },
         "topAssist": {
           "id": 386828,
           "name": "Lamine Yamal",
           "photo": "https://media.api-sports.io/football/players/386828.png",
-          "assists": 9,
-          "appearances": 13
+          "assists": 11,
+          "appearances": 14
         },
         "mostCards": {
           "id": 340626,
@@ -1386,15 +1395,15 @@
           "id": 1496,
           "name": "Raphinha",
           "photo": "https://media.api-sports.io/football/players/1496.png",
-          "goals": 15,
-          "appearances": 12
+          "goals": 18,
+          "appearances": 13
         },
         {
           "id": 386828,
           "name": "Lamine Yamal",
           "photo": "https://media.api-sports.io/football/players/386828.png",
-          "goals": 10,
-          "appearances": 13
+          "goals": 11,
+          "appearances": 14
         },
         {
           "id": 340626,
@@ -1409,8 +1418,8 @@
           "id": 386828,
           "name": "Lamine Yamal",
           "photo": "https://media.api-sports.io/football/players/386828.png",
-          "assists": 9,
-          "appearances": 13
+          "assists": 11,
+          "appearances": 14
         },
         {
           "id": 340626,
@@ -1423,20 +1432,20 @@
           "id": 138787,
           "name": "A. Gordon",
           "photo": "https://media.api-sports.io/football/players/138787.png",
-          "assists": 4,
-          "appearances": 12
-        },
-        {
-          "id": 1496,
-          "name": "Raphinha",
-          "photo": "https://media.api-sports.io/football/players/1496.png",
-          "assists": 3,
-          "appearances": 12
+          "assists": 5,
+          "appearances": 13
         },
         {
           "id": 133609,
           "name": "Pedri",
           "photo": "https://media.api-sports.io/football/players/133609.png",
+          "assists": 4,
+          "appearances": 14
+        },
+        {
+          "id": 1496,
+          "name": "Raphinha",
+          "photo": "https://media.api-sports.io/football/players/1496.png",
           "assists": 3,
           "appearances": 13
         }
@@ -1485,13 +1494,6 @@
           "photo": "https://media.api-sports.io/football/players/563.png",
           "goals": 6,
           "appearances": 13
-        },
-        {
-          "id": 323935,
-          "name": "G. Simeone",
-          "photo": "https://media.api-sports.io/football/players/323935.png",
-          "goals": 4,
-          "appearances": 14
         }
       ],
       "topAssists": [
@@ -1588,29 +1590,45 @@
       "leagueName": "La Liga",
       "keyPlayers": {
         "topScorer": {
-          "id": 23,
-          "name": "Sergio Gómez",
-          "photo": "https://media.api-sports.io/football/players/23.png",
-          "goals": 3,
-          "appearances": 5
+          "id": 7332,
+          "name": "L. Sučić",
+          "photo": "https://media.api-sports.io/football/players/7332.png",
+          "goals": 5,
+          "appearances": 13
         },
         "topAssist": {
           "id": 47323,
           "name": "Mikel Oyarzabal",
           "photo": "https://media.api-sports.io/football/players/47323.png",
-          "assists": 3,
-          "appearances": 5
+          "assists": 4,
+          "appearances": 13
         },
         "mostCards": {
-          "id": 405073,
-          "name": "Jon Martín",
-          "photo": "https://media.api-sports.io/football/players/405073.png",
-          "yellowCards": 2,
-          "redCards": 1
+          "id": 199044,
+          "name": "J. Aramburu",
+          "photo": "https://media.api-sports.io/football/players/199044.png",
+          "yellowCards": 5,
+          "redCards": 0
         }
       },
-      "topScorers": [],
-      "topAssists": []
+      "topScorers": [
+        {
+          "id": 7332,
+          "name": "L. Sučić",
+          "photo": "https://media.api-sports.io/football/players/7332.png",
+          "goals": 5,
+          "appearances": 13
+        }
+      ],
+      "topAssists": [
+        {
+          "id": 47323,
+          "name": "Mikel Oyarzabal",
+          "photo": "https://media.api-sports.io/football/players/47323.png",
+          "assists": 4,
+          "appearances": 13
+        }
+      ]
     },
     "746": {
       "teamId": 746,
@@ -1903,14 +1921,14 @@
           "name": "F. Kubala",
           "photo": "https://media.api-sports.io/football/players/66743.png",
           "goals": 3,
-          "appearances": 11
+          "appearances": 12
         },
         "topAssist": {
-          "id": 1233,
-          "name": "M. Frydrych",
-          "photo": "https://media.api-sports.io/football/players/1233.png",
-          "assists": 2,
-          "appearances": 9
+          "id": 271794,
+          "name": "J. Boula",
+          "photo": "https://media.api-sports.io/football/players/271794.png",
+          "assists": 3,
+          "appearances": 12
         },
         "mostCards": {
           "id": 66159,
