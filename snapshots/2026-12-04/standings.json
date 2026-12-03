@@ -2907,6 +2907,25 @@
     {
       "rank": 1,
       "team": {
+        "id": 761,
+        "name": "Sporting CP B",
+        "logo": "https://media.api-sports.io/football/teams/761.png"
+      },
+      "points": 26,
+      "all": {
+        "played": 12,
+        "win": 8,
+        "draw": 2,
+        "lose": 2,
+        "goals": {
+          "for": 19,
+          "against": 10
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "team": {
         "id": 6358,
         "name": "Lusitânia Lourosa",
         "logo": "https://media.api-sports.io/football/teams/6358.png"
@@ -2924,26 +2943,26 @@
       }
     },
     {
-      "rank": 2,
+      "rank": 3,
       "team": {
-        "id": 761,
-        "name": "Sporting CP B",
-        "logo": "https://media.api-sports.io/football/teams/761.png"
+        "id": 229,
+        "name": "Benfica B",
+        "logo": "https://media.api-sports.io/football/teams/229.png"
       },
-      "points": 25,
+      "points": 24,
       "all": {
-        "played": 11,
-        "win": 8,
-        "draw": 1,
+        "played": 12,
+        "win": 7,
+        "draw": 3,
         "lose": 2,
         "goals": {
-          "for": 18,
-          "against": 9
+          "for": 16,
+          "against": 8
         }
       }
     },
     {
-      "rank": 3,
+      "rank": 4,
       "team": {
         "id": 235,
         "name": "Penafiel",
@@ -2958,25 +2977,6 @@
         "goals": {
           "for": 23,
           "against": 12
-        }
-      }
-    },
-    {
-      "rank": 4,
-      "team": {
-        "id": 229,
-        "name": "Benfica B",
-        "logo": "https://media.api-sports.io/football/teams/229.png"
-      },
-      "points": 21,
-      "all": {
-        "played": 11,
-        "win": 6,
-        "draw": 3,
-        "lose": 2,
-        "goals": {
-          "for": 14,
-          "against": 8
         }
       }
     },
@@ -3021,25 +3021,6 @@
     {
       "rank": 7,
       "team": {
-        "id": 216,
-        "name": "Portimonense",
-        "logo": "https://media.api-sports.io/football/teams/216.png"
-      },
-      "points": 18,
-      "all": {
-        "played": 12,
-        "win": 5,
-        "draw": 3,
-        "lose": 4,
-        "goals": {
-          "for": 9,
-          "against": 11
-        }
-      }
-    },
-    {
-      "rank": 8,
-      "team": {
         "id": 231,
         "name": "Farense",
         "logo": "https://media.api-sports.io/football/teams/231.png"
@@ -3057,21 +3038,40 @@
       }
     },
     {
-      "rank": 9,
+      "rank": 8,
       "team": {
         "id": 4662,
         "name": "União de Leiria",
         "logo": "https://media.api-sports.io/football/teams/4662.png"
       },
-      "points": 17,
+      "points": 18,
       "all": {
-        "played": 11,
+        "played": 12,
         "win": 5,
-        "draw": 2,
+        "draw": 3,
         "lose": 4,
         "goals": {
-          "for": 16,
-          "against": 14
+          "for": 17,
+          "against": 15
+        }
+      }
+    },
+    {
+      "rank": 9,
+      "team": {
+        "id": 216,
+        "name": "Portimonense",
+        "logo": "https://media.api-sports.io/football/teams/216.png"
+      },
+      "points": 18,
+      "all": {
+        "played": 12,
+        "win": 5,
+        "draw": 3,
+        "lose": 4,
+        "goals": {
+          "for": 9,
+          "against": 11
         }
       }
     },
@@ -3122,13 +3122,13 @@
       },
       "points": 14,
       "all": {
-        "played": 11,
+        "played": 12,
         "win": 3,
         "draw": 5,
-        "lose": 3,
+        "lose": 4,
         "goals": {
           "for": 16,
-          "against": 15
+          "against": 17
         }
       }
     },
@@ -5931,20 +5931,39 @@
         "name": "Barcelona",
         "logo": "https://media.api-sports.io/football/teams/529.png"
       },
-      "points": 39,
+      "points": 42,
       "all": {
-        "played": 14,
-        "win": 13,
+        "played": 15,
+        "win": 14,
         "draw": 0,
         "lose": 1,
         "goals": {
-          "for": 56,
-          "against": 16
+          "for": 58,
+          "against": 17
         }
       }
     },
     {
       "rank": 2,
+      "team": {
+        "id": 541,
+        "name": "Real Madrid",
+        "logo": "https://media.api-sports.io/football/teams/541.png"
+      },
+      "points": 36,
+      "all": {
+        "played": 15,
+        "win": 12,
+        "draw": 0,
+        "lose": 3,
+        "goals": {
+          "for": 38,
+          "against": 13
+        }
+      }
+    },
+    {
+      "rank": 3,
       "team": {
         "id": 530,
         "name": "Atletico Madrid",
@@ -5952,32 +5971,13 @@
       },
       "points": 34,
       "all": {
-        "played": 14,
+        "played": 15,
         "win": 11,
         "draw": 1,
-        "lose": 2,
-        "goals": {
-          "for": 29,
-          "against": 12
-        }
-      }
-    },
-    {
-      "rank": 3,
-      "team": {
-        "id": 541,
-        "name": "Real Madrid",
-        "logo": "https://media.api-sports.io/football/teams/541.png"
-      },
-      "points": 33,
-      "all": {
-        "played": 14,
-        "win": 11,
-        "draw": 0,
         "lose": 3,
         "goals": {
-          "for": 34,
-          "against": 13
+          "for": 30,
+          "against": 14
         }
       }
     },
@@ -6028,13 +6028,13 @@
       },
       "points": 22,
       "all": {
-        "played": 14,
+        "played": 15,
         "win": 7,
         "draw": 1,
-        "lose": 6,
+        "lose": 7,
         "goals": {
           "for": 25,
-          "against": 27
+          "against": 31
         }
       }
     },
@@ -8605,6 +8605,25 @@
     {
       "rank": 2,
       "team": {
+        "id": 782,
+        "name": "Slovan Liberec",
+        "logo": "https://media.api-sports.io/football/teams/782.png"
+      },
+      "points": 33,
+      "all": {
+        "played": 16,
+        "win": 10,
+        "draw": 3,
+        "lose": 3,
+        "goals": {
+          "for": 24,
+          "against": 12
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "team": {
         "id": 640,
         "name": "Mlada Boleslav",
         "logo": "https://media.api-sports.io/football/teams/640.png"
@@ -8618,25 +8637,6 @@
         "goals": {
           "for": 26,
           "against": 17
-        }
-      }
-    },
-    {
-      "rank": 3,
-      "team": {
-        "id": 782,
-        "name": "Slovan Liberec",
-        "logo": "https://media.api-sports.io/football/teams/782.png"
-      },
-      "points": 30,
-      "all": {
-        "played": 15,
-        "win": 9,
-        "draw": 3,
-        "lose": 3,
-        "goals": {
-          "for": 21,
-          "against": 11
         }
       }
     },
@@ -8839,13 +8839,13 @@
       },
       "points": 14,
       "all": {
-        "played": 15,
+        "played": 16,
         "win": 4,
         "draw": 2,
-        "lose": 9,
+        "lose": 10,
         "goals": {
-          "for": 13,
-          "against": 28
+          "for": 14,
+          "against": 31
         }
       }
     },
