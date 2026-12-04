@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-03T02:01:17.091Z",
-  "totalFixtures": 134,
-  "uniquePairs": 134,
+  "generatedAt": "2026-12-04T01:58:19.747Z",
+  "totalFixtures": 130,
+  "uniquePairs": 130,
   "data": {
     "1494820": {
       "matches": [
@@ -9567,7 +9567,7 @@
         {
           "fixtureId": 1565201,
           "date": "2026-08-02T18:30:00+00:00",
-          "venue": "Stadionul Rapid-Giulesti",
+          "venue": "Superbet Arena - Giulesti",
           "leagueName": "Liga I",
           "homeTeamId": 6231,
           "homeTeam": "Rapid",
@@ -11679,14 +11679,71 @@
       }
     },
     "1575245": {
-      "matches": [],
+      "matches": [
+        {
+          "fixtureId": 1388501,
+          "date": "2026-02-14T14:30:00+00:00",
+          "venue": "Volksparkstadion",
+          "leagueName": "Bundesliga",
+          "homeTeamId": 175,
+          "homeTeam": "Hamburger SV",
+          "homeWinner": true,
+          "awayTeamId": 182,
+          "awayTeam": "Union Berlin",
+          "awayWinner": false,
+          "homeGoals": 3,
+          "awayGoals": 2
+        },
+        {
+          "fixtureId": 1388351,
+          "date": "2025-09-28T17:30:00+00:00",
+          "venue": "Stadion An der Alten Försterei",
+          "leagueName": "Bundesliga",
+          "homeTeamId": 182,
+          "homeTeam": "Union Berlin",
+          "homeWinner": null,
+          "awayTeamId": 175,
+          "awayTeam": "Hamburger SV",
+          "awayWinner": null,
+          "homeGoals": 0,
+          "awayGoals": 0
+        },
+        {
+          "fixtureId": 3100,
+          "date": "2019-04-28T11:30:00+00:00",
+          "venue": "An der Alten Försterei",
+          "leagueName": "2. Bundesliga",
+          "homeTeamId": 182,
+          "homeTeam": "Union Berlin",
+          "homeWinner": true,
+          "awayTeamId": 175,
+          "awayTeam": "Hamburger SV",
+          "awayWinner": false,
+          "homeGoals": 2,
+          "awayGoals": 0
+        },
+        {
+          "fixtureId": 2942,
+          "date": "2018-11-26T19:30:00+00:00",
+          "venue": "Volksparkstadion",
+          "leagueName": "2. Bundesliga",
+          "homeTeamId": 175,
+          "homeTeam": "Hamburger SV",
+          "homeWinner": null,
+          "awayTeamId": 182,
+          "awayTeam": "Union Berlin",
+          "awayWinner": null,
+          "homeGoals": 2,
+          "awayGoals": 2
+        }
+      ],
       "summary": {
-        "total": 0,
-        "homeWins": 0,
-        "awayWins": 0,
-        "draws": 0,
-        "homeGoals": 0,
-        "awayGoals": 0
+        "total": 4,
+        "homeWins": 1,
+        "awayWins": 1,
+        "draws": 2,
+        "homeGoals": 6,
+        "awayGoals": 5
       }
     },
     "1575555": {
@@ -14391,74 +14448,6 @@
         "awayGoals": 8
       }
     },
-    "1601633": {
-      "matches": [
-        {
-          "fixtureId": 1419900,
-          "date": "2026-03-18T19:00:00+00:00",
-          "venue": "Stadio Partenio-Adriano Lombardi",
-          "leagueName": "Serie B",
-          "homeTeamId": 528,
-          "homeTeam": "Avellino",
-          "homeWinner": true,
-          "awayTeamId": 1578,
-          "awayTeam": "Sudtirol",
-          "awayWinner": false,
-          "homeGoals": 3,
-          "awayGoals": 2
-        },
-        {
-          "fixtureId": 1419726,
-          "date": "2025-11-29T14:00:00+00:00",
-          "venue": "Stadio Marco Druso",
-          "leagueName": "Serie B",
-          "homeTeamId": 1578,
-          "homeTeam": "Sudtirol",
-          "homeWinner": false,
-          "awayTeamId": 528,
-          "awayTeam": "Avellino",
-          "awayWinner": true,
-          "homeGoals": 0,
-          "awayGoals": 1
-        },
-        {
-          "fixtureId": 705948,
-          "date": "2021-06-02T15:30:00+00:00",
-          "venue": "Stadio Marco Druso",
-          "leagueName": "Serie C - Girone A",
-          "homeTeamId": 1578,
-          "homeTeam": "Sudtirol",
-          "homeWinner": true,
-          "awayTeamId": 528,
-          "awayTeam": "Avellino",
-          "awayWinner": false,
-          "homeGoals": 1,
-          "awayGoals": 0
-        },
-        {
-          "fixtureId": 705947,
-          "date": "2021-05-30T15:30:00+00:00",
-          "venue": "Stadio Partenio-Adriano Lombardi",
-          "leagueName": "Serie C - Girone A",
-          "homeTeamId": 528,
-          "homeTeam": "Avellino",
-          "homeWinner": true,
-          "awayTeamId": 1578,
-          "awayTeam": "Sudtirol",
-          "awayWinner": false,
-          "homeGoals": 2,
-          "awayGoals": 0
-        }
-      ],
-      "summary": {
-        "total": 4,
-        "homeWins": 3,
-        "awayWins": 1,
-        "draws": 0,
-        "homeGoals": 6,
-        "awayGoals": 3
-      }
-    },
     "1601634": {
       "matches": [
         {
@@ -14609,254 +14598,6 @@
         "draws": 3,
         "homeGoals": 17,
         "awayGoals": 12
-      }
-    },
-    "1601635": {
-      "matches": [
-        {
-          "fixtureId": 1234914,
-          "date": "2025-03-08T14:00:00+00:00",
-          "venue": "Stadio Giovanni Zini",
-          "leagueName": "Serie B",
-          "homeTeamId": 520,
-          "homeTeam": "Cremonese",
-          "homeWinner": true,
-          "awayTeamId": 1687,
-          "awayTeam": "Catanzaro",
-          "awayWinner": false,
-          "homeGoals": 4,
-          "awayGoals": 0
-        },
-        {
-          "fixtureId": 1234680,
-          "date": "2024-09-20T18:30:00+00:00",
-          "venue": "Stadio Nicola Ceravolo",
-          "leagueName": "Serie B",
-          "homeTeamId": 1687,
-          "homeTeam": "Catanzaro",
-          "homeWinner": false,
-          "awayTeamId": 520,
-          "awayTeam": "Cremonese",
-          "awayWinner": true,
-          "homeGoals": 1,
-          "awayGoals": 2
-        },
-        {
-          "fixtureId": 1200642,
-          "date": "2024-05-25T18:30:00+00:00",
-          "venue": "Stadio Giovanni Zini",
-          "leagueName": "Serie B",
-          "homeTeamId": 520,
-          "homeTeam": "Cremonese",
-          "homeWinner": true,
-          "awayTeamId": 1687,
-          "awayTeam": "Catanzaro",
-          "awayWinner": false,
-          "homeGoals": 4,
-          "awayGoals": 1
-        },
-        {
-          "fixtureId": 1200641,
-          "date": "2024-05-21T18:30:00+00:00",
-          "venue": "Stadio Nicola Ceravolo",
-          "leagueName": "Serie B",
-          "homeTeamId": 1687,
-          "homeTeam": "Catanzaro",
-          "homeWinner": null,
-          "awayTeamId": 520,
-          "awayTeam": "Cremonese",
-          "awayWinner": null,
-          "homeGoals": 2,
-          "awayGoals": 2
-        },
-        {
-          "fixtureId": 1063302,
-          "date": "2024-04-20T14:15:00+00:00",
-          "venue": "Stadio Nicola Ceravolo",
-          "leagueName": "Serie B",
-          "homeTeamId": 1687,
-          "homeTeam": "Catanzaro",
-          "homeWinner": null,
-          "awayTeamId": 520,
-          "awayTeam": "Cremonese",
-          "awayWinner": null,
-          "homeGoals": 0,
-          "awayGoals": 0
-        },
-        {
-          "fixtureId": 1063006,
-          "date": "2023-08-19T18:30:00+00:00",
-          "venue": "Stadio Giovanni Zini",
-          "leagueName": "Serie B",
-          "homeTeamId": 520,
-          "homeTeam": "Cremonese",
-          "homeWinner": null,
-          "awayTeamId": 1687,
-          "awayTeam": "Catanzaro",
-          "awayWinner": null,
-          "homeGoals": 0,
-          "awayGoals": 0
-        }
-      ],
-      "summary": {
-        "total": 6,
-        "homeWins": 3,
-        "awayWins": 0,
-        "draws": 3,
-        "homeGoals": 12,
-        "awayGoals": 4
-      }
-    },
-    "1601636": {
-      "matches": [
-        {
-          "fixtureId": 1589303,
-          "date": "2026-07-25T16:00:00+00:00",
-          "venue": null,
-          "leagueName": "Friendlies Clubs",
-          "homeTeamId": 511,
-          "homeTeam": "Empoli",
-          "homeWinner": true,
-          "awayTeamId": 527,
-          "awayTeam": "Virtus Entella",
-          "awayWinner": false,
-          "homeGoals": 1,
-          "awayGoals": 0
-        },
-        {
-          "fixtureId": 1419939,
-          "date": "2026-04-19T17:30:00+00:00",
-          "venue": "Stadio Carlo Castellani",
-          "leagueName": "Serie B",
-          "homeTeamId": 511,
-          "homeTeam": "Empoli",
-          "homeWinner": null,
-          "awayTeamId": 527,
-          "awayTeam": "Virtus Entella",
-          "awayWinner": null,
-          "homeGoals": 1,
-          "awayGoals": 1
-        },
-        {
-          "fixtureId": 1419693,
-          "date": "2025-11-01T16:15:00+00:00",
-          "venue": "Stadio Comunale",
-          "leagueName": "Serie B",
-          "homeTeamId": 527,
-          "homeTeam": "Virtus Entella",
-          "homeWinner": true,
-          "awayTeamId": 511,
-          "awayTeam": "Empoli",
-          "awayWinner": false,
-          "homeGoals": 1,
-          "awayGoals": 0
-        },
-        {
-          "fixtureId": 1411820,
-          "date": "2025-07-26T16:30:00+00:00",
-          "venue": null,
-          "leagueName": "Friendlies Clubs",
-          "homeTeamId": 511,
-          "homeTeam": "Empoli",
-          "homeWinner": false,
-          "awayTeamId": 527,
-          "awayTeam": "Virtus Entella",
-          "awayWinner": true,
-          "homeGoals": 1,
-          "awayGoals": 2
-        },
-        {
-          "fixtureId": 628279,
-          "date": "2021-03-20T13:00:00+00:00",
-          "venue": "Stadio Carlo Castellani",
-          "leagueName": "Serie B",
-          "homeTeamId": 511,
-          "homeTeam": "Empoli",
-          "homeWinner": true,
-          "awayTeamId": 527,
-          "awayTeam": "Virtus Entella",
-          "awayWinner": false,
-          "homeGoals": 1,
-          "awayGoals": 0
-        },
-        {
-          "fixtureId": 628089,
-          "date": "2020-12-12T13:00:00+00:00",
-          "venue": "Stadio Comunale Chiavari",
-          "leagueName": "Serie B",
-          "homeTeamId": 527,
-          "homeTeam": "Virtus Entella",
-          "homeWinner": false,
-          "awayTeamId": 511,
-          "awayTeam": "Empoli",
-          "awayWinner": true,
-          "homeGoals": 2,
-          "awayGoals": 5
-        },
-        {
-          "fixtureId": 235489,
-          "date": "2020-07-17T19:00:00+00:00",
-          "venue": "Stadio Carlo Castellani",
-          "leagueName": "Serie B",
-          "homeTeamId": 511,
-          "homeTeam": "Empoli",
-          "homeWinner": false,
-          "awayTeamId": 527,
-          "awayTeam": "Virtus Entella",
-          "awayWinner": true,
-          "homeGoals": 2,
-          "awayGoals": 4
-        },
-        {
-          "fixtureId": 235299,
-          "date": "2019-12-14T14:00:00+00:00",
-          "venue": "Stadio Comunale Chiavari",
-          "leagueName": "Serie B",
-          "homeTeamId": 527,
-          "homeTeam": "Virtus Entella",
-          "homeWinner": true,
-          "awayTeamId": 511,
-          "awayTeam": "Empoli",
-          "awayWinner": false,
-          "homeGoals": 2,
-          "awayGoals": 0
-        },
-        {
-          "fixtureId": 9187,
-          "date": "2018-03-11T16:30:00+00:00",
-          "venue": "Carlo Castellani",
-          "leagueName": "Serie B",
-          "homeTeamId": 511,
-          "homeTeam": "Empoli",
-          "homeWinner": true,
-          "awayTeamId": 527,
-          "awayTeam": "Virtus Entella",
-          "awayWinner": false,
-          "homeGoals": 2,
-          "awayGoals": 1
-        },
-        {
-          "fixtureId": 9409,
-          "date": "2017-10-16T18:30:00+00:00",
-          "venue": "Stadio Comunale",
-          "leagueName": "Serie B",
-          "homeTeamId": 527,
-          "homeTeam": "Virtus Entella",
-          "homeWinner": false,
-          "awayTeamId": 511,
-          "awayTeam": "Empoli",
-          "awayWinner": true,
-          "homeGoals": 2,
-          "awayGoals": 3
-        }
-      ],
-      "summary": {
-        "total": 10,
-        "homeWins": 4,
-        "awayWins": 5,
-        "draws": 1,
-        "homeGoals": 15,
-        "awayGoals": 16
       }
     },
     "1601637": {
@@ -15128,102 +14869,6 @@
         "draws": 5,
         "homeGoals": 7,
         "awayGoals": 10
-      }
-    },
-    "1601642": {
-      "matches": [
-        {
-          "fixtureId": 38430,
-          "date": "2019-04-08T19:00:00+00:00",
-          "venue": "Renzo Barbera",
-          "leagueName": "Serie B",
-          "homeTeamId": 522,
-          "homeTeam": "Palermo",
-          "homeWinner": true,
-          "awayTeamId": 504,
-          "awayTeam": "Hellas Verona",
-          "awayWinner": false,
-          "homeGoals": 1,
-          "awayGoals": 0
-        },
-        {
-          "fixtureId": 38260,
-          "date": "2018-11-23T20:00:00+00:00",
-          "venue": "Marc'Antonio Bentegodi",
-          "leagueName": "Serie B",
-          "homeTeamId": 504,
-          "homeTeam": "Hellas Verona",
-          "homeWinner": null,
-          "awayTeamId": 522,
-          "awayTeam": "Palermo",
-          "awayWinner": null,
-          "homeGoals": 1,
-          "awayGoals": 1
-        },
-        {
-          "fixtureId": 196782,
-          "date": "2016-05-15T18:45:00+00:00",
-          "venue": "Renzo Barbera",
-          "leagueName": "Serie A",
-          "homeTeamId": 522,
-          "homeTeam": "Palermo",
-          "homeWinner": true,
-          "awayTeamId": 504,
-          "awayTeam": "Hellas Verona",
-          "awayWinner": false,
-          "homeGoals": 3,
-          "awayGoals": 2
-        },
-        {
-          "fixtureId": 196590,
-          "date": "2016-01-10T14:00:00+00:00",
-          "venue": "Marc'Antonio Bentegodi",
-          "leagueName": "Serie A",
-          "homeTeamId": 504,
-          "homeTeam": "Hellas Verona",
-          "homeWinner": false,
-          "awayTeamId": 522,
-          "awayTeam": "Palermo",
-          "awayWinner": true,
-          "homeGoals": 0,
-          "awayGoals": 1
-        },
-        {
-          "fixtureId": 196987,
-          "date": "2015-02-01T14:00:00+00:00",
-          "venue": "Stadio Renzo Barbera (Palermo)",
-          "leagueName": "Serie A",
-          "homeTeamId": 522,
-          "homeTeam": "Palermo",
-          "homeWinner": true,
-          "awayTeamId": 504,
-          "awayTeam": "Hellas Verona",
-          "awayWinner": false,
-          "homeGoals": 2,
-          "awayGoals": 1
-        },
-        {
-          "fixtureId": 196802,
-          "date": "2014-09-15T18:45:00+00:00",
-          "venue": "Stadio Marc'Antonio Bentegodi (Verona)",
-          "leagueName": "Serie A",
-          "homeTeamId": 504,
-          "homeTeam": "Hellas Verona",
-          "homeWinner": true,
-          "awayTeamId": 522,
-          "awayTeam": "Palermo",
-          "awayWinner": false,
-          "homeGoals": 2,
-          "awayGoals": 1
-        }
-      ],
-      "summary": {
-        "total": 6,
-        "homeWins": 1,
-        "awayWins": 4,
-        "draws": 1,
-        "homeGoals": 6,
-        "awayGoals": 9
       }
     },
     "1601946": {
@@ -15531,14 +15176,99 @@
       }
     },
     "1603094": {
-      "matches": [],
+      "matches": [
+        {
+          "fixtureId": 1436166,
+          "date": "2026-04-24T16:10:00+00:00",
+          "venue": "Al-Hazem Club Stadium",
+          "leagueName": "Pro League",
+          "homeTeamId": 2945,
+          "homeTeam": "Al-Hazm",
+          "homeWinner": true,
+          "awayTeamId": 10511,
+          "awayTeam": "Al Riyadh",
+          "awayWinner": false,
+          "homeGoals": 2,
+          "awayGoals": 1
+        },
+        {
+          "fixtureId": 1436020,
+          "date": "2025-12-29T17:30:00+00:00",
+          "venue": "Prince Faisal bin Fahd Stadium",
+          "leagueName": "Pro League",
+          "homeTeamId": 10511,
+          "homeTeam": "Al Riyadh",
+          "homeWinner": false,
+          "awayTeamId": 2945,
+          "awayTeam": "Al-Hazm",
+          "awayWinner": true,
+          "homeGoals": 1,
+          "awayGoals": 2
+        },
+        {
+          "fixtureId": 1074520,
+          "date": "2024-05-18T16:20:00+00:00",
+          "venue": "Ar-Rass Stadium",
+          "leagueName": "Pro League",
+          "homeTeamId": 2945,
+          "homeTeam": "Al-Hazm",
+          "homeWinner": null,
+          "awayTeamId": 10511,
+          "awayTeam": "Al Riyadh",
+          "awayWinner": null,
+          "homeGoals": 1,
+          "awayGoals": 1
+        },
+        {
+          "fixtureId": 1074368,
+          "date": "2023-11-30T15:00:00+00:00",
+          "venue": "Prince Faisal bin Fahd Stadium",
+          "leagueName": "Pro League",
+          "homeTeamId": 10511,
+          "homeTeam": "Al Riyadh",
+          "homeWinner": null,
+          "awayTeamId": 2945,
+          "awayTeam": "Al-Hazm",
+          "awayWinner": null,
+          "homeGoals": 0,
+          "awayGoals": 0
+        },
+        {
+          "fixtureId": 984718,
+          "date": "2023-04-03T18:30:00+00:00",
+          "venue": "Prince Turki bin Abdul Aziz Stadium",
+          "leagueName": "Division 1",
+          "homeTeamId": 10511,
+          "homeTeam": "Al Riyadh",
+          "homeWinner": null,
+          "awayTeamId": 2945,
+          "awayTeam": "Al-Hazm",
+          "awayWinner": null,
+          "homeGoals": 0,
+          "awayGoals": 0
+        },
+        {
+          "fixtureId": 932108,
+          "date": "2022-10-31T14:50:00+00:00",
+          "venue": "Ar-Rass Stadium",
+          "leagueName": "Division 1",
+          "homeTeamId": 2945,
+          "homeTeam": "Al-Hazm",
+          "homeWinner": true,
+          "awayTeamId": 10511,
+          "awayTeam": "Al Riyadh",
+          "awayWinner": false,
+          "homeGoals": 2,
+          "awayGoals": 1
+        }
+      ],
       "summary": {
-        "total": 0,
+        "total": 6,
         "homeWins": 0,
-        "awayWins": 0,
-        "draws": 0,
-        "homeGoals": 0,
-        "awayGoals": 0
+        "awayWins": 3,
+        "draws": 3,
+        "homeGoals": 4,
+        "awayGoals": 7
       }
     },
     "1647402": {
