@@ -61872,31 +61872,31 @@
         "yellow": {
           "0-15": {
             "total": 1,
-            "percentage": "2.94%"
+            "percentage": "2.86%"
           },
           "16-30": {
             "total": 2,
-            "percentage": "5.88%"
+            "percentage": "5.71%"
           },
           "31-45": {
             "total": 5,
-            "percentage": "14.71%"
+            "percentage": "14.29%"
           },
           "46-60": {
             "total": 7,
-            "percentage": "20.59%"
+            "percentage": "20.00%"
           },
           "61-75": {
             "total": 6,
-            "percentage": "17.65%"
+            "percentage": "17.14%"
           },
           "76-90": {
             "total": 9,
-            "percentage": "26.47%"
+            "percentage": "25.71%"
           },
           "91-105": {
-            "total": 4,
-            "percentage": "11.76%"
+            "total": 5,
+            "percentage": "14.29%"
           },
           "106-120": {
             "total": null,
@@ -64952,7 +64952,7 @@
       {
         "fixture": {
           "id": 1648186,
-          "referee": "Erwin Blank, Netherlands",
+          "referee": "E. Blank",
           "timezone": "UTC",
           "date": "2026-12-01T20:00:00+00:00",
           "timestamp": 1796155200,
@@ -65962,7 +65962,7 @@
       {
         "fixture": {
           "id": 1648199,
-          "referee": "Clay Ruperti, Netherlands",
+          "referee": "C. Ruperti",
           "timezone": "UTC",
           "date": "2026-12-03T19:00:00+00:00",
           "timestamp": 1796324400,
@@ -91312,7 +91312,7 @@
       {
         "fixture": {
           "id": 1651670,
-          "referee": "Ricardo De Burgos Bengoetxea, Spain",
+          "referee": "R. De Burgos",
           "timezone": "UTC",
           "date": "2026-12-03T20:00:00+00:00",
           "timestamp": 1796328000,
@@ -94350,7 +94350,7 @@
       {
         "fixture": {
           "id": 1651676,
-          "referee": "Mateo Busquets Ferrer, Spain",
+          "referee": "M. Busquets",
           "timezone": "UTC",
           "date": "2026-12-03T18:00:00+00:00",
           "timestamp": 1796320800,
@@ -113547,7 +113547,7 @@
       {
         "fixture": {
           "id": 1651657,
-          "referee": "Jose Luis Guzman Mansilla, Spain",
+          "referee": "J. Guzman",
           "timezone": "UTC",
           "date": "2026-12-02T19:00:00+00:00",
           "timestamp": 1796238000,
@@ -114569,7 +114569,7 @@
       {
         "fixture": {
           "id": 1651682,
-          "referee": "Andres Fuentes Molina, Spain",
+          "referee": "A. Fuentes",
           "timezone": "UTC",
           "date": "2026-12-02T19:00:00+00:00",
           "timestamp": 1796238000,
@@ -116601,7 +116601,7 @@
       {
         "fixture": {
           "id": 1651657,
-          "referee": "Jose Luis Guzman Mansilla, Spain",
+          "referee": "J. Guzman",
           "timezone": "UTC",
           "date": "2026-12-02T19:00:00+00:00",
           "timestamp": 1796238000,
@@ -117623,7 +117623,7 @@
       {
         "fixture": {
           "id": 1651658,
-          "referee": "Isidro Diaz de Mera Escuderos, Spain",
+          "referee": "I. Diaz",
           "timezone": "UTC",
           "date": "2026-12-03T20:00:00+00:00",
           "timestamp": 1796328000,
@@ -117633,7 +117633,7 @@
           },
           "venue": {
             "id": null,
-            "name": "Campo Municipal Nuevo Urritxe",
+            "name": "Campo Municipal de Urritxe",
             "city": "Amorebieta-Etxano"
           },
           "status": {
@@ -118641,7 +118641,7 @@
       {
         "fixture": {
           "id": 1651678,
-          "referee": "Manuel Angel Perez Hernandez, Spain",
+          "referee": "M. Perez",
           "timezone": "UTC",
           "date": "2026-12-02T19:00:00+00:00",
           "timestamp": 1796238000,
@@ -126749,7 +126749,7 @@
       {
         "fixture": {
           "id": 1651675,
-          "referee": "Alejandro Ojaos Valera, Spain",
+          "referee": "A. Ojaos",
           "timezone": "UTC",
           "date": "2026-12-02T20:00:00+00:00",
           "timestamp": 1796241600,
@@ -157152,6 +157152,76 @@
     "lastFixtures": [
       {
         "fixture": {
+          "id": 1653974,
+          "referee": "Joseph Dickerson",
+          "timezone": "UTC",
+          "date": "2026-12-06T00:30:00+00:00",
+          "timestamp": 1796517000,
+          "periods": {
+            "first": null,
+            "second": null
+          },
+          "venue": {
+            "id": 1618,
+            "name": "Boston Stadium",
+            "city": "Boston"
+          },
+          "status": {
+            "long": "Halftime",
+            "short": "HT",
+            "elapsed": 45,
+            "extra": null
+          }
+        },
+        "league": {
+          "id": 253,
+          "name": "Major League Soccer",
+          "country": "USA",
+          "logo": "https://media.api-sports.io/football/leagues/253.png",
+          "flag": "https://media.api-sports.io/flags/us.svg",
+          "season": 2026,
+          "round": "Quarter-finals",
+          "standings": true
+        },
+        "teams": {
+          "home": {
+            "id": 1609,
+            "name": "New England Revolution",
+            "logo": "https://media.api-sports.io/football/teams/1609.png",
+            "winner": null
+          },
+          "away": {
+            "id": 1613,
+            "name": "Columbus Crew",
+            "logo": "https://media.api-sports.io/football/teams/1613.png",
+            "winner": null
+          }
+        },
+        "goals": {
+          "home": 1,
+          "away": 1
+        },
+        "score": {
+          "halftime": {
+            "home": 1,
+            "away": 1
+          },
+          "fulltime": {
+            "home": null,
+            "away": null
+          },
+          "extratime": {
+            "home": null,
+            "away": null
+          },
+          "penalty": {
+            "home": null,
+            "away": null
+          }
+        }
+      },
+      {
+        "fixture": {
           "id": 1653394,
           "referee": "Guido Gonzales Jr",
           "timezone": "UTC",
@@ -157779,76 +157849,6 @@
             "away": null
           }
         }
-      },
-      {
-        "fixture": {
-          "id": 1490516,
-          "referee": "T. Penso",
-          "timezone": "UTC",
-          "date": "2026-10-10T23:30:00+00:00",
-          "timestamp": 1791675000,
-          "periods": {
-            "first": 1791675000,
-            "second": 1791678600
-          },
-          "venue": {
-            "id": 1618,
-            "name": "Gillette Stadium",
-            "city": "Boston"
-          },
-          "status": {
-            "long": "Match Finished",
-            "short": "FT",
-            "elapsed": 90,
-            "extra": null
-          }
-        },
-        "league": {
-          "id": 253,
-          "name": "Major League Soccer",
-          "country": "USA",
-          "logo": "https://media.api-sports.io/football/leagues/253.png",
-          "flag": "https://media.api-sports.io/flags/us.svg",
-          "season": 2026,
-          "round": "Regular Season - 28",
-          "standings": true
-        },
-        "teams": {
-          "home": {
-            "id": 1609,
-            "name": "New England Revolution",
-            "logo": "https://media.api-sports.io/football/teams/1609.png",
-            "winner": false
-          },
-          "away": {
-            "id": 1595,
-            "name": "Seattle Sounders",
-            "logo": "https://media.api-sports.io/football/teams/1595.png",
-            "winner": true
-          }
-        },
-        "goals": {
-          "home": 0,
-          "away": 3
-        },
-        "score": {
-          "halftime": {
-            "home": 0,
-            "away": 1
-          },
-          "fulltime": {
-            "home": 0,
-            "away": 3
-          },
-          "extratime": {
-            "home": null,
-            "away": null
-          },
-          "penalty": {
-            "home": null,
-            "away": null
-          }
-        }
       }
     ]
   },
@@ -158172,6 +158172,76 @@
       }
     },
     "lastFixtures": [
+      {
+        "fixture": {
+          "id": 1653974,
+          "referee": "Joseph Dickerson",
+          "timezone": "UTC",
+          "date": "2026-12-06T00:30:00+00:00",
+          "timestamp": 1796517000,
+          "periods": {
+            "first": null,
+            "second": null
+          },
+          "venue": {
+            "id": 1618,
+            "name": "Boston Stadium",
+            "city": "Boston"
+          },
+          "status": {
+            "long": "Halftime",
+            "short": "HT",
+            "elapsed": 45,
+            "extra": null
+          }
+        },
+        "league": {
+          "id": 253,
+          "name": "Major League Soccer",
+          "country": "USA",
+          "logo": "https://media.api-sports.io/football/leagues/253.png",
+          "flag": "https://media.api-sports.io/flags/us.svg",
+          "season": 2026,
+          "round": "Quarter-finals",
+          "standings": true
+        },
+        "teams": {
+          "home": {
+            "id": 1609,
+            "name": "New England Revolution",
+            "logo": "https://media.api-sports.io/football/teams/1609.png",
+            "winner": null
+          },
+          "away": {
+            "id": 1613,
+            "name": "Columbus Crew",
+            "logo": "https://media.api-sports.io/football/teams/1613.png",
+            "winner": null
+          }
+        },
+        "goals": {
+          "home": 1,
+          "away": 1
+        },
+        "score": {
+          "halftime": {
+            "home": 1,
+            "away": 1
+          },
+          "fulltime": {
+            "home": null,
+            "away": null
+          },
+          "extratime": {
+            "home": null,
+            "away": null
+          },
+          "penalty": {
+            "home": null,
+            "away": null
+          }
+        }
+      },
       {
         "fixture": {
           "id": 1649500,
@@ -158791,76 +158861,6 @@
           "fulltime": {
             "home": 3,
             "away": 1
-          },
-          "extratime": {
-            "home": null,
-            "away": null
-          },
-          "penalty": {
-            "home": null,
-            "away": null
-          }
-        }
-      },
-      {
-        "fixture": {
-          "id": 1490515,
-          "referee": "R. Mendoza",
-          "timezone": "UTC",
-          "date": "2026-10-10T23:30:00+00:00",
-          "timestamp": 1791675000,
-          "periods": {
-            "first": 1791675000,
-            "second": 1791678600
-          },
-          "venue": {
-            "id": 20500,
-            "name": "Exploria Stadium",
-            "city": "Orlando"
-          },
-          "status": {
-            "long": "Match Finished",
-            "short": "FT",
-            "elapsed": 90,
-            "extra": null
-          }
-        },
-        "league": {
-          "id": 253,
-          "name": "Major League Soccer",
-          "country": "USA",
-          "logo": "https://media.api-sports.io/football/leagues/253.png",
-          "flag": "https://media.api-sports.io/flags/us.svg",
-          "season": 2026,
-          "round": "Regular Season - 28",
-          "standings": true
-        },
-        "teams": {
-          "home": {
-            "id": 1598,
-            "name": "Orlando City SC",
-            "logo": "https://media.api-sports.io/football/teams/1598.png",
-            "winner": true
-          },
-          "away": {
-            "id": 1613,
-            "name": "Columbus Crew",
-            "logo": "https://media.api-sports.io/football/teams/1613.png",
-            "winner": false
-          }
-        },
-        "goals": {
-          "home": 3,
-          "away": 2
-        },
-        "score": {
-          "halftime": {
-            "home": 2,
-            "away": 1
-          },
-          "fulltime": {
-            "home": 3,
-            "away": 2
           },
           "extratime": {
             "home": null,
@@ -174400,7 +174400,7 @@
       {
         "fixture": {
           "id": 1565314,
-          "referee": "R. Vidican",
+          "referee": "Rares George Vidican, Romania",
           "timezone": "UTC",
           "date": "2026-11-28T12:30:00+00:00",
           "timestamp": 1795869000,
@@ -174470,7 +174470,7 @@
       {
         "fixture": {
           "id": 1565308,
-          "referee": "V. Flueran",
+          "referee": "Viorel Nicusor Flueran, Romania",
           "timezone": "UTC",
           "date": "2026-11-20T15:30:00+00:00",
           "timestamp": 1795188600,
@@ -174480,7 +174480,7 @@
           },
           "venue": {
             "id": null,
-            "name": "Stadionul Municipal",
+            "name": "Stadionul Municipal Botoșani",
             "city": "Botosani"
           },
           "status": {
@@ -174540,7 +174540,7 @@
       {
         "fixture": {
           "id": 1565301,
-          "referee": "H. Fesnic",
+          "referee": "Horatiu Fesnic, Romania",
           "timezone": "UTC",
           "date": "2026-11-08T14:00:00+00:00",
           "timestamp": 1794146400,
@@ -174550,7 +174550,7 @@
           },
           "venue": {
             "id": null,
-            "name": "Stadionul Sepsi",
+            "name": "Sepsi Arena",
             "city": "Sfantu Gheorghe"
           },
           "status": {
@@ -174610,7 +174610,7 @@
       {
         "fixture": {
           "id": 1565290,
-          "referee": "G. Catalin",
+          "referee": "George Catalin Roman, Romania",
           "timezone": "UTC",
           "date": "2026-11-02T15:30:00+00:00",
           "timestamp": 1793633400,
@@ -174750,7 +174750,7 @@
       {
         "fixture": {
           "id": 1565281,
-          "referee": "G. Gaman",
+          "referee": "George Catalin Gaman, Romania",
           "timezone": "UTC",
           "date": "2026-10-24T12:30:00+00:00",
           "timestamp": 1792845000,
@@ -174820,7 +174820,7 @@
       {
         "fixture": {
           "id": 1565273,
-          "referee": "G. Mihuleac",
+          "referee": "Gabriel Mihuleac, Romania",
           "timezone": "UTC",
           "date": "2026-10-19T18:00:00+00:00",
           "timestamp": 1792432800,
@@ -174890,7 +174890,7 @@
       {
         "fixture": {
           "id": 1565263,
-          "referee": "M. Barbu",
+          "referee": "Marian Barbu, Romania",
           "timezone": "UTC",
           "date": "2026-10-09T15:00:00+00:00",
           "timestamp": 1791558000,
@@ -174960,7 +174960,7 @@
       {
         "fixture": {
           "id": 1565258,
-          "referee": "F. Andrei",
+          "referee": "Florin Andrei, Romania",
           "timezone": "UTC",
           "date": "2026-09-20T11:00:00+00:00",
           "timestamp": 1789902000,
@@ -175414,7 +175414,7 @@
       {
         "fixture": {
           "id": 1565312,
-          "referee": "I. Calin",
+          "referee": "Iulian Calin, Romania",
           "timezone": "UTC",
           "date": "2026-11-29T18:00:00+00:00",
           "timestamp": 1795975200,
@@ -175424,7 +175424,7 @@
           },
           "venue": {
             "id": null,
-            "name": "Superbet Arena - Giulesti",
+            "name": "Stadionul Rapid-Giulești",
             "city": "Bucharest"
           },
           "status": {
@@ -175484,7 +175484,7 @@
       {
         "fixture": {
           "id": 1565308,
-          "referee": "V. Flueran",
+          "referee": "Viorel Nicusor Flueran, Romania",
           "timezone": "UTC",
           "date": "2026-11-20T15:30:00+00:00",
           "timestamp": 1795188600,
@@ -175494,7 +175494,7 @@
           },
           "venue": {
             "id": null,
-            "name": "Stadionul Municipal",
+            "name": "Stadionul Municipal Botoșani",
             "city": "Botosani"
           },
           "status": {
@@ -175554,7 +175554,7 @@
       {
         "fixture": {
           "id": 1565299,
-          "referee": "G. Catalin",
+          "referee": "George Catalin Roman, Romania",
           "timezone": "UTC",
           "date": "2026-11-09T18:00:00+00:00",
           "timestamp": 1794247200,
@@ -175564,7 +175564,7 @@
           },
           "venue": {
             "id": null,
-            "name": "Stadionul Municipal",
+            "name": "Stadionul Municipal Botoșani",
             "city": "Botosani"
           },
           "status": {
@@ -175624,7 +175624,7 @@
       {
         "fixture": {
           "id": 1565294,
-          "referee": "G. Mihuleac",
+          "referee": "Gabriel Mihuleac, Romania",
           "timezone": "UTC",
           "date": "2026-11-01T15:30:00+00:00",
           "timestamp": 1793547000,
@@ -175764,7 +175764,7 @@
       {
         "fixture": {
           "id": 1565284,
-          "referee": "M. Birsan",
+          "referee": "Marcel Birsan, Romania",
           "timezone": "UTC",
           "date": "2026-10-23T15:00:00+00:00",
           "timestamp": 1792767600,
@@ -175834,7 +175834,7 @@
       {
         "fixture": {
           "id": 1565271,
-          "referee": "R. Vidican",
+          "referee": "Rares George Vidican, Romania",
           "timezone": "UTC",
           "date": "2026-10-16T18:00:00+00:00",
           "timestamp": 1792173600,
@@ -175844,7 +175844,7 @@
           },
           "venue": {
             "id": null,
-            "name": "Arena Nationala",
+            "name": "Dinamo Stadium",
             "city": "Bucharest"
           },
           "status": {
@@ -175904,7 +175904,7 @@
       {
         "fixture": {
           "id": 1565267,
-          "referee": "K. Szabolcs",
+          "referee": "Szabolcs Kovacs, Romania",
           "timezone": "UTC",
           "date": "2026-10-10T14:15:00+00:00",
           "timestamp": 1791641700,
@@ -175974,7 +175974,7 @@
       {
         "fixture": {
           "id": 1565255,
-          "referee": "I. Calin",
+          "referee": "Iulian Calin, Romania",
           "timezone": "UTC",
           "date": "2026-09-19T14:30:00+00:00",
           "timestamp": 1789828200,
@@ -176420,7 +176420,7 @@
       {
         "fixture": {
           "id": 1565315,
-          "referee": "A. Chivulete",
+          "referee": "Andrei Florin Chivulete, Romania",
           "timezone": "UTC",
           "date": "2026-11-29T13:00:00+00:00",
           "timestamp": 1795957200,
@@ -176430,7 +176430,7 @@
           },
           "venue": {
             "id": null,
-            "name": "Stadionul Otelul",
+            "name": "Stadionul Oțelul",
             "city": "Galati"
           },
           "status": {
@@ -176490,7 +176490,7 @@
       {
         "fixture": {
           "id": 1565310,
-          "referee": "R. Vidican",
+          "referee": "Rares George Vidican, Romania",
           "timezone": "UTC",
           "date": "2026-11-22T15:30:00+00:00",
           "timestamp": 1795361400,
@@ -176500,7 +176500,7 @@
           },
           "venue": {
             "id": null,
-            "name": "Arena Francisc Neuman",
+            "name": "Stadionul Francisc von Neumann",
             "city": "Arad"
           },
           "status": {
@@ -176560,7 +176560,7 @@
       {
         "fixture": {
           "id": 1565302,
-          "referee": "G. Gaman",
+          "referee": "George Catalin Gaman, Romania",
           "timezone": "UTC",
           "date": "2026-11-06T15:30:00+00:00",
           "timestamp": 1793979000,
@@ -176570,7 +176570,7 @@
           },
           "venue": {
             "id": null,
-            "name": "Arena Francisc Neuman",
+            "name": "Stadionul Francisc von Neumann",
             "city": "Arad"
           },
           "status": {
@@ -176630,7 +176630,7 @@
       {
         "fixture": {
           "id": 1565288,
-          "referee": "M. Birsan",
+          "referee": "Marcel Birsan, Romania",
           "timezone": "UTC",
           "date": "2026-11-01T18:30:00+00:00",
           "timestamp": 1793557800,
@@ -176640,7 +176640,7 @@
           },
           "venue": {
             "id": null,
-            "name": "Arena Nationala",
+            "name": "Dinamo Stadium",
             "city": "Bucharest"
           },
           "status": {
@@ -176770,7 +176770,7 @@
       {
         "fixture": {
           "id": 1565283,
-          "referee": "G. Mihuleac",
+          "referee": "Gabriel Mihuleac, Romania",
           "timezone": "UTC",
           "date": "2026-10-24T15:00:00+00:00",
           "timestamp": 1792854000,
@@ -176840,7 +176840,7 @@
       {
         "fixture": {
           "id": 1565278,
-          "referee": "M. Birsan",
+          "referee": "Marcel Birsan, Romania",
           "timezone": "UTC",
           "date": "2026-10-18T15:15:00+00:00",
           "timestamp": 1792336500,
@@ -176910,7 +176910,7 @@
       {
         "fixture": {
           "id": 1565267,
-          "referee": "K. Szabolcs",
+          "referee": "Szabolcs Kovacs, Romania",
           "timezone": "UTC",
           "date": "2026-10-10T14:15:00+00:00",
           "timestamp": 1791641700,
@@ -176980,7 +176980,7 @@
       {
         "fixture": {
           "id": 1565262,
-          "referee": "R. M. Petrescu",
+          "referee": "Radu Marian Petrescu, Romania",
           "timezone": "UTC",
           "date": "2026-09-18T15:00:00+00:00",
           "timestamp": 1789743600,
@@ -178464,7 +178464,7 @@
       {
         "fixture": {
           "id": 1565317,
-          "referee": "G. Gaman",
+          "referee": "George Catalin Gaman, Romania",
           "timezone": "UTC",
           "date": "2026-11-27T15:30:00+00:00",
           "timestamp": 1795793400,
@@ -178534,7 +178534,7 @@
       {
         "fixture": {
           "id": 1565306,
-          "referee": "F. Andrei",
+          "referee": "Florin Andrei, Romania",
           "timezone": "UTC",
           "date": "2026-11-20T18:30:00+00:00",
           "timestamp": 1795199400,
@@ -178544,7 +178544,7 @@
           },
           "venue": {
             "id": null,
-            "name": "Central Stadium Hagi Academy",
+            "name": "Stadionul Central-Academia Gheorghe Hagi",
             "city": "Ovidiu"
           },
           "status": {
@@ -178604,7 +178604,7 @@
       {
         "fixture": {
           "id": 1565296,
-          "referee": "G. Mihuleac",
+          "referee": "Gabriel Mihuleac, Romania",
           "timezone": "UTC",
           "date": "2026-11-07T13:00:00+00:00",
           "timestamp": 1794056400,
@@ -178674,7 +178674,7 @@
       {
         "fixture": {
           "id": 1565293,
-          "referee": "I. Calin",
+          "referee": "Iulian Calin, Romania",
           "timezone": "UTC",
           "date": "2026-11-02T18:30:00+00:00",
           "timestamp": 1793644200,
@@ -178814,7 +178814,7 @@
       {
         "fixture": {
           "id": 1565280,
-          "referee": "A. Cojocaru",
+          "referee": "Adrian Viorel Cojocaru, Romania",
           "timezone": "UTC",
           "date": "2026-10-23T18:00:00+00:00",
           "timestamp": 1792778400,
@@ -178884,7 +178884,7 @@
       {
         "fixture": {
           "id": 1565276,
-          "referee": "G. Catalin",
+          "referee": "George Catalin Roman, Romania",
           "timezone": "UTC",
           "date": "2026-10-19T15:00:00+00:00",
           "timestamp": 1792422000,
@@ -178954,7 +178954,7 @@
       {
         "fixture": {
           "id": 1565270,
-          "referee": "R. Vidican",
+          "referee": "Rares George Vidican, Romania",
           "timezone": "UTC",
           "date": "2026-10-12T18:00:00+00:00",
           "timestamp": 1791828000,
@@ -179024,7 +179024,7 @@
       {
         "fixture": {
           "id": 1565207,
-          "referee": "H. Mladinovici",
+          "referee": "Horia Gabriel Mladinovici, Romania",
           "timezone": "UTC",
           "date": "2026-10-08T17:30:00+00:00",
           "timestamp": 1791480600,
@@ -208748,7 +208748,7 @@
       {
         "fixture": {
           "id": 1651666,
-          "referee": "Daniel Miranda Bolano, Spain",
+          "referee": "D. Miranda",
           "timezone": "UTC",
           "date": "2026-12-02T19:00:00+00:00",
           "timestamp": 1796238000,
@@ -222851,7 +222851,7 @@
       {
         "fixture": {
           "id": 1651665,
-          "referee": "Gonzalo Romero Freixas, Spain",
+          "referee": "G. Romero",
           "timezone": "UTC",
           "date": "2026-12-02T17:30:00+00:00",
           "timestamp": 1796232600,
