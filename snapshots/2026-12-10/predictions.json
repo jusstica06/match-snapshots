@@ -312,23 +312,23 @@
     "season": 2026,
     "homeTeamId": 3683,
     "awayTeamId": 413,
-    "metaExpectedHome": 1.23,
-    "metaExpectedAway": 1.716,
-    "metaExpectedTotal": 2.946,
-    "teamGoalsHomeLambda": 1.417,
-    "teamGoalsAwayLambda": 1.906,
-    "probOver25": 0.59092,
-    "probOver35": 0.36926000000000003,
-    "probBTTS": 0.6006400000000001,
+    "metaExpectedHome": 1.377,
+    "metaExpectedAway": 1.55,
+    "metaExpectedTotal": 2.927,
+    "teamGoalsHomeLambda": 1.539,
+    "teamGoalsAwayLambda": 1.835,
+    "probOver25": 0.5866600000000001,
+    "probOver35": 0.36484,
+    "probBTTS": 0.60936,
     "probabilities": {
-      "over25": 0.59092,
-      "over35": 0.36926000000000003,
-      "btts": 0.6006400000000001,
-      "home15": 0.414,
-      "away15": 0.568,
-      "prob1X": 0.507,
-      "probX2": 0.72528,
-      "prob12": 0.7677200000000001
+      "over25": 0.5866600000000001,
+      "over35": 0.36484,
+      "btts": 0.60936,
+      "home15": 0.4551,
+      "away15": 0.5475,
+      "prob1X": 0.5808000000000001,
+      "probX2": 0.6593600000000001,
+      "prob12": 0.7598400000000001
     },
     "advice": {
       "over25": "Üst",
@@ -1459,6 +1459,40 @@
       "home15": "Üst",
       "away15": "Üst",
       "matchResult": "12"
+    }
+  },
+  "1654582": {
+    "schemaVersion": "v4.2-calibrated-2026-07",
+    "fixtureId": 1654582,
+    "leagueId": 10,
+    "season": 2026,
+    "homeTeamId": 21472,
+    "awayTeamId": 19075,
+    "metaExpectedHome": 0.569,
+    "metaExpectedAway": 0.945,
+    "metaExpectedTotal": 1.514,
+    "teamGoalsHomeLambda": 0.787,
+    "teamGoalsAwayLambda": 1.057,
+    "probOver25": 0.21216000000000002,
+    "probOver35": 0.0772,
+    "probBTTS": 0.28074,
+    "probabilities": {
+      "over25": 0.21216000000000002,
+      "over35": 0.0772,
+      "btts": 0.28074,
+      "home15": 0.1865,
+      "away15": 0.2852,
+      "prob1X": 0.56148,
+      "probX2": 0.78498,
+      "prob12": 0.6535400000000001
+    },
+    "advice": {
+      "over25": "Alt",
+      "over35": "Alt",
+      "btts": "Yok",
+      "home15": "Alt",
+      "away15": "Alt",
+      "matchResult": "X2"
     }
   }
 }
