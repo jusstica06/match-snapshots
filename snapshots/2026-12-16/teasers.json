@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T01:43:34.654Z",
+  "generatedAt": "2026-12-15T01:39:32.633Z",
   "picks": [
     {
       "fixtureId": 1556158,
@@ -129,22 +129,23 @@
       "prob": 0.3595
     },
     {
-      "fixtureId": 1553130,
-      "leagueId": 106,
+      "fixtureId": 1554241,
+      "leagueId": 287,
       "season": 2026,
-      "kickoffTs": 1797440400,
-      "homeTeamId": 336,
-      "homeTeam": "Jagiellonia",
-      "awayTeamId": 348,
-      "awayTeam": "Pogon Szczecin",
-      "expectedHome": 1.269,
-      "expectedAway": 1.165,
-      "expectedTotal": 2.434,
-      "teamGoalsHomeLambda": 1.358,
-      "teamGoalsAwayLambda": 1.268,
-      "type": "over35",
-      "label": "Toplam 3.5 Üst",
-      "prob": 0.2519
+      "kickoffTs": 1797436800,
+      "homeTeamId": 12323,
+      "homeTeam": "Loznica",
+      "awayTeamId": 2647,
+      "awayTeam": "Metalac GM",
+      "expectedHome": 0.953,
+      "expectedAway": 1.116,
+      "expectedTotal": 2.069,
+      "teamGoalsHomeLambda": 1.06,
+      "teamGoalsAwayLambda": 1.168,
+      "type": "home15",
+      "label": "Loznica 1.5 Üst",
+      "prob": 0.2863,
+      "side": "home"
     },
     {
       "fixtureId": 1569474,
@@ -200,6 +201,42 @@
       "type": "doubleChance",
       "label": "Ev veya Deplasman (12)",
       "prob": 0.7917
+    },
+    {
+      "fixtureId": 1553130,
+      "leagueId": 106,
+      "season": 2026,
+      "kickoffTs": 1797447600,
+      "homeTeamId": 336,
+      "homeTeam": "Jagiellonia",
+      "awayTeamId": 348,
+      "awayTeam": "Pogon Szczecin",
+      "expectedHome": 1.258,
+      "expectedAway": 1.155,
+      "expectedTotal": 2.413,
+      "teamGoalsHomeLambda": 1.346,
+      "teamGoalsAwayLambda": 1.257,
+      "type": "over35",
+      "label": "Toplam 3.5 Üst",
+      "prob": 0.2472
+    },
+    {
+      "fixtureId": 1559212,
+      "leagueId": 145,
+      "season": 2026,
+      "kickoffTs": 1797447600,
+      "homeTeamId": 263,
+      "homeTeam": "Beerschot VA",
+      "awayTeamId": 14130,
+      "awayTeam": "Club Brugge II",
+      "expectedHome": 2.64,
+      "expectedAway": 0.965,
+      "expectedTotal": 3.605,
+      "teamGoalsHomeLambda": 3.119,
+      "teamGoalsAwayLambda": 0.998,
+      "type": "doubleChance",
+      "label": "Ev veya Beraberlik (1X)",
+      "prob": 0.888
     }
   ]
 }
