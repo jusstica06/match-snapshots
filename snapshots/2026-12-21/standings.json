@@ -26,20 +26,39 @@
         "name": "Manchester City",
         "logo": "https://media.api-sports.io/football/teams/50.png"
       },
-      "points": 28,
+      "points": 31,
       "all": {
-        "played": 15,
-        "win": 8,
+        "played": 16,
+        "win": 9,
         "draw": 4,
         "lose": 3,
         "goals": {
-          "for": 30,
-          "against": 20
+          "for": 32,
+          "against": 21
         }
       }
     },
     {
       "rank": 3,
+      "team": {
+        "id": 40,
+        "name": "Liverpool",
+        "logo": "https://media.api-sports.io/football/teams/40.png"
+      },
+      "points": 29,
+      "all": {
+        "played": 16,
+        "win": 8,
+        "draw": 5,
+        "lose": 3,
+        "goals": {
+          "for": 23,
+          "against": 16
+        }
+      }
+    },
+    {
+      "rank": 4,
       "team": {
         "id": 51,
         "name": "Brighton",
@@ -58,26 +77,26 @@
       }
     },
     {
-      "rank": 4,
+      "rank": 5,
       "team": {
-        "id": 40,
-        "name": "Liverpool",
-        "logo": "https://media.api-sports.io/football/teams/40.png"
+        "id": 63,
+        "name": "Leeds",
+        "logo": "https://media.api-sports.io/football/teams/63.png"
       },
-      "points": 26,
+      "points": 27,
       "all": {
-        "played": 15,
+        "played": 16,
         "win": 7,
-        "draw": 5,
+        "draw": 6,
         "lose": 3,
         "goals": {
-          "for": 21,
-          "against": 15
+          "for": 22,
+          "against": 12
         }
       }
     },
     {
-      "rank": 5,
+      "rank": 6,
       "team": {
         "id": 55,
         "name": "Brentford",
@@ -85,18 +104,37 @@
       },
       "points": 25,
       "all": {
-        "played": 15,
+        "played": 16,
         "win": 6,
         "draw": 7,
-        "lose": 2,
+        "lose": 3,
         "goals": {
-          "for": 28,
-          "against": 13
+          "for": 29,
+          "against": 17
         }
       }
     },
     {
-      "rank": 6,
+      "rank": 7,
+      "team": {
+        "id": 34,
+        "name": "Newcastle",
+        "logo": "https://media.api-sports.io/football/teams/34.png"
+      },
+      "points": 25,
+      "all": {
+        "played": 16,
+        "win": 7,
+        "draw": 4,
+        "lose": 5,
+        "goals": {
+          "for": 25,
+          "against": 21
+        }
+      }
+    },
+    {
+      "rank": 8,
       "team": {
         "id": 64,
         "name": "Hull City",
@@ -104,37 +142,18 @@
       },
       "points": 24,
       "all": {
-        "played": 15,
+        "played": 16,
         "win": 6,
         "draw": 6,
-        "lose": 3,
+        "lose": 4,
         "goals": {
-          "for": 21,
-          "against": 14
+          "for": 22,
+          "against": 16
         }
       }
     },
     {
-      "rank": 7,
-      "team": {
-        "id": 63,
-        "name": "Leeds",
-        "logo": "https://media.api-sports.io/football/teams/63.png"
-      },
-      "points": 24,
-      "all": {
-        "played": 15,
-        "win": 6,
-        "draw": 6,
-        "lose": 3,
-        "goals": {
-          "for": 19,
-          "against": 12
-        }
-      }
-    },
-    {
-      "rank": 8,
+      "rank": 9,
       "team": {
         "id": 49,
         "name": "Chelsea",
@@ -153,7 +172,26 @@
       }
     },
     {
-      "rank": 9,
+      "rank": 10,
+      "team": {
+        "id": 35,
+        "name": "Bournemouth",
+        "logo": "https://media.api-sports.io/football/teams/35.png"
+      },
+      "points": 23,
+      "all": {
+        "played": 16,
+        "win": 6,
+        "draw": 5,
+        "lose": 5,
+        "goals": {
+          "for": 22,
+          "against": 22
+        }
+      }
+    },
+    {
+      "rank": 11,
       "team": {
         "id": 66,
         "name": "Aston Villa",
@@ -172,44 +210,6 @@
       }
     },
     {
-      "rank": 10,
-      "team": {
-        "id": 34,
-        "name": "Newcastle",
-        "logo": "https://media.api-sports.io/football/teams/34.png"
-      },
-      "points": 22,
-      "all": {
-        "played": 15,
-        "win": 6,
-        "draw": 4,
-        "lose": 5,
-        "goals": {
-          "for": 21,
-          "against": 20
-        }
-      }
-    },
-    {
-      "rank": 11,
-      "team": {
-        "id": 35,
-        "name": "Bournemouth",
-        "logo": "https://media.api-sports.io/football/teams/35.png"
-      },
-      "points": 22,
-      "all": {
-        "played": 15,
-        "win": 6,
-        "draw": 4,
-        "lose": 5,
-        "goals": {
-          "for": 21,
-          "against": 21
-        }
-      }
-    },
-    {
       "rank": 12,
       "team": {
         "id": 47,
@@ -218,13 +218,13 @@
       },
       "points": 20,
       "all": {
-        "played": 15,
+        "played": 16,
         "win": 5,
         "draw": 5,
-        "lose": 5,
+        "lose": 6,
         "goals": {
-          "for": 16,
-          "against": 15
+          "for": 17,
+          "against": 17
         }
       }
     },
@@ -250,6 +250,25 @@
     {
       "rank": 14,
       "team": {
+        "id": 1346,
+        "name": "Coventry",
+        "logo": "https://media.api-sports.io/football/teams/1346.png"
+      },
+      "points": 16,
+      "all": {
+        "played": 16,
+        "win": 5,
+        "draw": 1,
+        "lose": 10,
+        "goals": {
+          "for": 17,
+          "against": 34
+        }
+      }
+    },
+    {
+      "rank": 15,
+      "team": {
         "id": 65,
         "name": "Nottingham Forest",
         "logo": "https://media.api-sports.io/football/teams/65.png"
@@ -267,25 +286,6 @@
       }
     },
     {
-      "rank": 15,
-      "team": {
-        "id": 1346,
-        "name": "Coventry",
-        "logo": "https://media.api-sports.io/football/teams/1346.png"
-      },
-      "points": 15,
-      "all": {
-        "played": 15,
-        "win": 5,
-        "draw": 0,
-        "lose": 10,
-        "goals": {
-          "for": 16,
-          "against": 33
-        }
-      }
-    },
-    {
       "rank": 16,
       "team": {
         "id": 36,
@@ -294,13 +294,13 @@
       },
       "points": 13,
       "all": {
-        "played": 15,
+        "played": 16,
         "win": 2,
         "draw": 7,
-        "lose": 6,
+        "lose": 7,
         "goals": {
           "for": 15,
-          "against": 20
+          "against": 23
         }
       }
     },
@@ -461,24 +461,43 @@
     {
       "rank": 5,
       "team": {
-        "id": 240,
-        "name": "Arouca",
-        "logo": "https://media.api-sports.io/football/teams/240.png"
+        "id": 762,
+        "name": "GIL Vicente",
+        "logo": "https://media.api-sports.io/football/teams/762.png"
       },
-      "points": 22,
+      "points": 24,
       "all": {
-        "played": 14,
-        "win": 6,
-        "draw": 4,
-        "lose": 4,
+        "played": 15,
+        "win": 7,
+        "draw": 3,
+        "lose": 5,
         "goals": {
-          "for": 16,
-          "against": 12
+          "for": 15,
+          "against": 14
         }
       }
     },
     {
       "rank": 6,
+      "team": {
+        "id": 240,
+        "name": "Arouca",
+        "logo": "https://media.api-sports.io/football/teams/240.png"
+      },
+      "points": 23,
+      "all": {
+        "played": 15,
+        "win": 6,
+        "draw": 5,
+        "lose": 4,
+        "goals": {
+          "for": 17,
+          "against": 13
+        }
+      }
+    },
+    {
+      "rank": 7,
       "team": {
         "id": 217,
         "name": "SC Braga",
@@ -493,25 +512,6 @@
         "goals": {
           "for": 19,
           "against": 17
-        }
-      }
-    },
-    {
-      "rank": 7,
-      "team": {
-        "id": 762,
-        "name": "GIL Vicente",
-        "logo": "https://media.api-sports.io/football/teams/762.png"
-      },
-      "points": 21,
-      "all": {
-        "played": 14,
-        "win": 6,
-        "draw": 3,
-        "lose": 5,
-        "goals": {
-          "for": 14,
-          "against": 14
         }
       }
     },
@@ -543,13 +543,13 @@
       },
       "points": 18,
       "all": {
-        "played": 14,
+        "played": 15,
         "win": 5,
         "draw": 3,
-        "lose": 6,
+        "lose": 7,
         "goals": {
           "for": 21,
-          "against": 20
+          "against": 21
         }
       }
     },
@@ -674,15 +674,15 @@
         "name": "Casa Pia",
         "logo": "https://media.api-sports.io/football/teams/4716.png"
       },
-      "points": 10,
+      "points": 11,
       "all": {
-        "played": 14,
+        "played": 15,
         "win": 2,
-        "draw": 4,
+        "draw": 5,
         "lose": 8,
         "goals": {
-          "for": 9,
-          "against": 24
+          "for": 10,
+          "against": 25
         }
       }
     },
@@ -1039,14 +1039,14 @@
         "name": "Barcelona",
         "logo": "https://media.api-sports.io/football/teams/529.png"
       },
-      "points": 48,
+      "points": 51,
       "all": {
-        "played": 17,
-        "win": 16,
+        "played": 18,
+        "win": 17,
         "draw": 0,
         "lose": 1,
         "goals": {
-          "for": 68,
+          "for": 71,
           "against": 18
         }
       }
@@ -1115,14 +1115,14 @@
         "name": "Sevilla",
         "logo": "https://media.api-sports.io/football/teams/536.png"
       },
-      "points": 26,
+      "points": 29,
       "all": {
-        "played": 16,
-        "win": 7,
+        "played": 17,
+        "win": 8,
         "draw": 5,
         "lose": 4,
         "goals": {
-          "for": 28,
+          "for": 32,
           "against": 23
         }
       }
@@ -1130,24 +1130,43 @@
     {
       "rank": 6,
       "team": {
+        "id": 533,
+        "name": "Villarreal",
+        "logo": "https://media.api-sports.io/football/teams/533.png"
+      },
+      "points": 27,
+      "all": {
+        "played": 17,
+        "win": 8,
+        "draw": 3,
+        "lose": 6,
+        "goals": {
+          "for": 29,
+          "against": 21
+        }
+      }
+    },
+    {
+      "rank": 7,
+      "team": {
         "id": 548,
         "name": "Real Sociedad",
         "logo": "https://media.api-sports.io/football/teams/548.png"
       },
       "points": 25,
       "all": {
-        "played": 17,
+        "played": 18,
         "win": 8,
         "draw": 1,
-        "lose": 8,
+        "lose": 9,
         "goals": {
           "for": 28,
-          "against": 34
+          "against": 37
         }
       }
     },
     {
-      "rank": 7,
+      "rank": 8,
       "team": {
         "id": 531,
         "name": "Athletic Club",
@@ -1166,26 +1185,26 @@
       }
     },
     {
-      "rank": 8,
+      "rank": 9,
       "team": {
-        "id": 533,
-        "name": "Villarreal",
-        "logo": "https://media.api-sports.io/football/teams/533.png"
+        "id": 540,
+        "name": "Espanyol",
+        "logo": "https://media.api-sports.io/football/teams/540.png"
       },
-      "points": 24,
+      "points": 21,
       "all": {
-        "played": 16,
-        "win": 7,
-        "draw": 3,
+        "played": 17,
+        "win": 5,
+        "draw": 6,
         "lose": 6,
         "goals": {
-          "for": 26,
-          "against": 20
+          "for": 19,
+          "against": 17
         }
       }
     },
     {
-      "rank": 9,
+      "rank": 10,
       "team": {
         "id": 542,
         "name": "Alaves",
@@ -1204,7 +1223,7 @@
       }
     },
     {
-      "rank": 10,
+      "rank": 11,
       "team": {
         "id": 4665,
         "name": "Racing Santander",
@@ -1212,18 +1231,18 @@
       },
       "points": 21,
       "all": {
-        "played": 16,
+        "played": 17,
         "win": 6,
         "draw": 3,
-        "lose": 7,
+        "lose": 8,
         "goals": {
           "for": 25,
-          "against": 36
+          "against": 40
         }
       }
     },
     {
-      "rank": 11,
+      "rank": 12,
       "team": {
         "id": 544,
         "name": "Deportivo La Coruna",
@@ -1242,7 +1261,7 @@
       }
     },
     {
-      "rank": 12,
+      "rank": 13,
       "team": {
         "id": 727,
         "name": "Osasuna",
@@ -1250,32 +1269,13 @@
       },
       "points": 19,
       "all": {
-        "played": 16,
+        "played": 17,
         "win": 5,
         "draw": 4,
-        "lose": 7,
-        "goals": {
-          "for": 16,
-          "against": 29
-        }
-      }
-    },
-    {
-      "rank": 13,
-      "team": {
-        "id": 540,
-        "name": "Espanyol",
-        "logo": "https://media.api-sports.io/football/teams/540.png"
-      },
-      "points": 18,
-      "all": {
-        "played": 16,
-        "win": 4,
-        "draw": 6,
-        "lose": 6,
+        "lose": 8,
         "goals": {
           "for": 17,
-          "against": 17
+          "against": 32
         }
       }
     },
@@ -1307,13 +1307,13 @@
       },
       "points": 17,
       "all": {
-        "played": 16,
+        "played": 17,
         "win": 4,
         "draw": 5,
-        "lose": 7,
+        "lose": 8,
         "goals": {
           "for": 15,
-          "against": 23
+          "against": 25
         }
       }
     },
@@ -1442,18 +1442,56 @@
       },
       "points": 39,
       "all": {
-        "played": 18,
+        "played": 19,
         "win": 12,
         "draw": 3,
-        "lose": 3,
+        "lose": 4,
         "goals": {
-          "for": 33,
-          "against": 18
+          "for": 34,
+          "against": 21
         }
       }
     },
     {
       "rank": 3,
+      "team": {
+        "id": 9580,
+        "name": "Burgos",
+        "logo": "https://media.api-sports.io/football/teams/9580.png"
+      },
+      "points": 33,
+      "all": {
+        "played": 19,
+        "win": 10,
+        "draw": 3,
+        "lose": 6,
+        "goals": {
+          "for": 28,
+          "against": 25
+        }
+      }
+    },
+    {
+      "rank": 4,
+      "team": {
+        "id": 545,
+        "name": "Eibar",
+        "logo": "https://media.api-sports.io/football/teams/545.png"
+      },
+      "points": 32,
+      "all": {
+        "played": 19,
+        "win": 9,
+        "draw": 5,
+        "lose": 5,
+        "goals": {
+          "for": 28,
+          "against": 19
+        }
+      }
+    },
+    {
+      "rank": 5,
       "team": {
         "id": 715,
         "name": "Granada CF",
@@ -1472,7 +1510,7 @@
       }
     },
     {
-      "rank": 4,
+      "rank": 6,
       "team": {
         "id": 547,
         "name": "Girona",
@@ -1480,18 +1518,18 @@
       },
       "points": 31,
       "all": {
-        "played": 18,
+        "played": 19,
         "win": 9,
         "draw": 4,
-        "lose": 5,
+        "lose": 6,
         "goals": {
-          "for": 30,
-          "against": 17
+          "for": 31,
+          "against": 20
         }
       }
     },
     {
-      "rank": 5,
+      "rank": 7,
       "team": {
         "id": 798,
         "name": "Mallorca",
@@ -1510,64 +1548,45 @@
       }
     },
     {
-      "rank": 6,
-      "team": {
-        "id": 9580,
-        "name": "Burgos",
-        "logo": "https://media.api-sports.io/football/teams/9580.png"
-      },
-      "points": 30,
-      "all": {
-        "played": 18,
-        "win": 9,
-        "draw": 3,
-        "lose": 6,
-        "goals": {
-          "for": 25,
-          "against": 24
-        }
-      }
-    },
-    {
-      "rank": 7,
-      "team": {
-        "id": 545,
-        "name": "Eibar",
-        "logo": "https://media.api-sports.io/football/teams/545.png"
-      },
-      "points": 29,
-      "all": {
-        "played": 18,
-        "win": 8,
-        "draw": 5,
-        "lose": 5,
-        "goals": {
-          "for": 26,
-          "against": 19
-        }
-      }
-    },
-    {
       "rank": 8,
       "team": {
         "id": 713,
         "name": "Cordoba",
         "logo": "https://media.api-sports.io/football/teams/713.png"
       },
-      "points": 29,
+      "points": 30,
       "all": {
-        "played": 18,
+        "played": 19,
         "win": 9,
-        "draw": 2,
+        "draw": 3,
         "lose": 7,
         "goals": {
-          "for": 36,
-          "against": 31
+          "for": 38,
+          "against": 33
         }
       }
     },
     {
       "rank": 9,
+      "team": {
+        "id": 720,
+        "name": "Valladolid",
+        "logo": "https://media.api-sports.io/football/teams/720.png"
+      },
+      "points": 28,
+      "all": {
+        "played": 19,
+        "win": 8,
+        "draw": 4,
+        "lose": 7,
+        "goals": {
+          "for": 31,
+          "against": 27
+        }
+      }
+    },
+    {
+      "rank": 10,
       "team": {
         "id": 534,
         "name": "Las Palmas",
@@ -1575,37 +1594,37 @@
       },
       "points": 27,
       "all": {
-        "played": 18,
+        "played": 19,
         "win": 8,
         "draw": 3,
-        "lose": 7,
-        "goals": {
-          "for": 27,
-          "against": 28
-        }
-      }
-    },
-    {
-      "rank": 10,
-      "team": {
-        "id": 720,
-        "name": "Valladolid",
-        "logo": "https://media.api-sports.io/football/teams/720.png"
-      },
-      "points": 25,
-      "all": {
-        "played": 18,
-        "win": 7,
-        "draw": 4,
-        "lose": 7,
+        "lose": 8,
         "goals": {
           "for": 28,
-          "against": 26
+          "against": 30
         }
       }
     },
     {
       "rank": 11,
+      "team": {
+        "id": 9593,
+        "name": "Sabadell",
+        "logo": "https://media.api-sports.io/football/teams/9593.png"
+      },
+      "points": 25,
+      "all": {
+        "played": 19,
+        "win": 5,
+        "draw": 10,
+        "lose": 4,
+        "goals": {
+          "for": 17,
+          "against": 17
+        }
+      }
+    },
+    {
+      "rank": 12,
       "team": {
         "id": 718,
         "name": "Oviedo",
@@ -1624,7 +1643,7 @@
       }
     },
     {
-      "rank": 12,
+      "rank": 13,
       "team": {
         "id": 731,
         "name": "Sporting Gijon",
@@ -1643,7 +1662,7 @@
       }
     },
     {
-      "rank": 13,
+      "rank": 14,
       "team": {
         "id": 719,
         "name": "Tenerife",
@@ -1658,25 +1677,6 @@
         "goals": {
           "for": 21,
           "against": 24
-        }
-      }
-    },
-    {
-      "rank": 14,
-      "team": {
-        "id": 9593,
-        "name": "Sabadell",
-        "logo": "https://media.api-sports.io/football/teams/9593.png"
-      },
-      "points": 22,
-      "all": {
-        "played": 18,
-        "win": 4,
-        "draw": 10,
-        "lose": 4,
-        "goals": {
-          "for": 15,
-          "against": 16
         }
       }
     },
@@ -1759,6 +1759,25 @@
     {
       "rank": 19,
       "team": {
+        "id": 9585,
+        "name": "Real Sociedad II",
+        "logo": "https://media.api-sports.io/football/teams/9585.png"
+      },
+      "points": 17,
+      "all": {
+        "played": 19,
+        "win": 4,
+        "draw": 5,
+        "lose": 10,
+        "goals": {
+          "for": 23,
+          "against": 34
+        }
+      }
+    },
+    {
+      "rank": 20,
+      "team": {
         "id": 9571,
         "name": "Celta de Vigo II",
         "logo": "https://media.api-sports.io/football/teams/9571.png"
@@ -1772,25 +1791,6 @@
         "goals": {
           "for": 23,
           "against": 31
-        }
-      }
-    },
-    {
-      "rank": 20,
-      "team": {
-        "id": 9585,
-        "name": "Real Sociedad II",
-        "logo": "https://media.api-sports.io/football/teams/9585.png"
-      },
-      "points": 16,
-      "all": {
-        "played": 18,
-        "win": 4,
-        "draw": 4,
-        "lose": 10,
-        "goals": {
-          "for": 21,
-          "against": 32
         }
       }
     },
@@ -1822,13 +1822,13 @@
       },
       "points": 7,
       "all": {
-        "played": 18,
+        "played": 19,
         "win": 1,
         "draw": 4,
-        "lose": 13,
+        "lose": 14,
         "goals": {
           "for": 16,
-          "against": 41
+          "against": 43
         }
       }
     }
@@ -1843,13 +1843,13 @@
       },
       "points": 16,
       "all": {
-        "played": 7,
+        "played": 8,
         "win": 5,
         "draw": 1,
-        "lose": 1,
+        "lose": 2,
         "goals": {
-          "for": 16,
-          "against": 5
+          "for": 17,
+          "against": 8
         }
       }
     },
@@ -1894,28 +1894,66 @@
     {
       "rank": 4,
       "team": {
-        "id": 947,
-        "name": "Brisbane Roar",
-        "logo": "https://media.api-sports.io/football/teams/947.png"
+        "id": 939,
+        "name": "Western Sydney Wanderers",
+        "logo": "https://media.api-sports.io/football/teams/939.png"
       },
       "points": 14,
       "all": {
-        "played": 6,
+        "played": 8,
         "win": 4,
         "draw": 2,
-        "lose": 0,
+        "lose": 2,
         "goals": {
-          "for": 7,
-          "against": 3
+          "for": 15,
+          "against": 12
         }
       }
     },
     {
       "rank": 5,
       "team": {
-        "id": 939,
-        "name": "Western Sydney Wanderers",
-        "logo": "https://media.api-sports.io/football/teams/939.png"
+        "id": 947,
+        "name": "Brisbane Roar",
+        "logo": "https://media.api-sports.io/football/teams/947.png"
+      },
+      "points": 14,
+      "all": {
+        "played": 7,
+        "win": 4,
+        "draw": 2,
+        "lose": 1,
+        "goals": {
+          "for": 7,
+          "against": 6
+        }
+      }
+    },
+    {
+      "rank": 6,
+      "team": {
+        "id": 24608,
+        "name": "Auckland",
+        "logo": "https://media.api-sports.io/football/teams/24608.png"
+      },
+      "points": 12,
+      "all": {
+        "played": 8,
+        "win": 3,
+        "draw": 3,
+        "lose": 2,
+        "goals": {
+          "for": 13,
+          "against": 12
+        }
+      }
+    },
+    {
+      "rank": 7,
+      "team": {
+        "id": 945,
+        "name": "Melbourne City",
+        "logo": "https://media.api-sports.io/football/teams/945.png"
       },
       "points": 11,
       "all": {
@@ -1924,46 +1962,8 @@
         "draw": 2,
         "lose": 2,
         "goals": {
-          "for": 12,
-          "against": 12
-        }
-      }
-    },
-    {
-      "rank": 6,
-      "team": {
-        "id": 945,
-        "name": "Melbourne City",
-        "logo": "https://media.api-sports.io/football/teams/945.png"
-      },
-      "points": 10,
-      "all": {
-        "played": 6,
-        "win": 3,
-        "draw": 1,
-        "lose": 2,
-        "goals": {
           "for": 7,
           "against": 8
-        }
-      }
-    },
-    {
-      "rank": 7,
-      "team": {
-        "id": 24608,
-        "name": "Auckland",
-        "logo": "https://media.api-sports.io/football/teams/24608.png"
-      },
-      "points": 9,
-      "all": {
-        "played": 7,
-        "win": 2,
-        "draw": 3,
-        "lose": 2,
-        "goals": {
-          "for": 10,
-          "against": 11
         }
       }
     },
@@ -1974,11 +1974,11 @@
         "name": "Melbourne Victory",
         "logo": "https://media.api-sports.io/football/teams/944.png"
       },
-      "points": 8,
+      "points": 9,
       "all": {
-        "played": 7,
+        "played": 8,
         "win": 1,
-        "draw": 5,
+        "draw": 6,
         "lose": 1,
         "goals": {
           "for": 10,
@@ -2071,15 +2071,15 @@
         "name": "Galatasaray",
         "logo": "https://media.api-sports.io/football/teams/645.png"
       },
-      "points": 38,
+      "points": 39,
       "all": {
-        "played": 15,
+        "played": 16,
         "win": 12,
-        "draw": 2,
+        "draw": 3,
         "lose": 1,
         "goals": {
-          "for": 37,
-          "against": 19
+          "for": 38,
+          "against": 20
         }
       }
     },
@@ -2204,15 +2204,15 @@
         "name": "Başakşehir",
         "logo": "https://media.api-sports.io/football/teams/564.png"
       },
-      "points": 24,
+      "points": 25,
       "all": {
-        "played": 15,
+        "played": 16,
         "win": 7,
-        "draw": 3,
+        "draw": 4,
         "lose": 5,
         "goals": {
-          "for": 30,
-          "against": 24
+          "for": 31,
+          "against": 25
         }
       }
     },
@@ -2257,6 +2257,25 @@
     {
       "rank": 11,
       "team": {
+        "id": 607,
+        "name": "Konyaspor",
+        "logo": "https://media.api-sports.io/football/teams/607.png"
+      },
+      "points": 17,
+      "all": {
+        "played": 16,
+        "win": 5,
+        "draw": 2,
+        "lose": 9,
+        "goals": {
+          "for": 14,
+          "against": 22
+        }
+      }
+    },
+    {
+      "rank": 12,
+      "team": {
         "id": 6343,
         "name": "Çorum FK",
         "logo": "https://media.api-sports.io/football/teams/6343.png"
@@ -2274,7 +2293,26 @@
       }
     },
     {
-      "rank": 12,
+      "rank": 13,
+      "team": {
+        "id": 1009,
+        "name": "Erzurumspor FK",
+        "logo": "https://media.api-sports.io/football/teams/1009.png"
+      },
+      "points": 16,
+      "all": {
+        "played": 16,
+        "win": 4,
+        "draw": 4,
+        "lose": 8,
+        "goals": {
+          "for": 13,
+          "against": 25
+        }
+      }
+    },
+    {
+      "rank": 14,
       "team": {
         "id": 997,
         "name": "Gençlerbirliği S.K.",
@@ -2293,59 +2331,21 @@
       }
     },
     {
-      "rank": 13,
-      "team": {
-        "id": 1009,
-        "name": "Erzurumspor FK",
-        "logo": "https://media.api-sports.io/football/teams/1009.png"
-      },
-      "points": 15,
-      "all": {
-        "played": 15,
-        "win": 4,
-        "draw": 3,
-        "lose": 8,
-        "goals": {
-          "for": 12,
-          "against": 24
-        }
-      }
-    },
-    {
-      "rank": 14,
-      "team": {
-        "id": 607,
-        "name": "Konyaspor",
-        "logo": "https://media.api-sports.io/football/teams/607.png"
-      },
-      "points": 14,
-      "all": {
-        "played": 15,
-        "win": 4,
-        "draw": 2,
-        "lose": 9,
-        "goals": {
-          "for": 13,
-          "against": 22
-        }
-      }
-    },
-    {
       "rank": 15,
       "team": {
         "id": 996,
         "name": "Alanyaspor",
         "logo": "https://media.api-sports.io/football/teams/996.png"
       },
-      "points": 13,
+      "points": 14,
       "all": {
-        "played": 15,
+        "played": 16,
         "win": 3,
-        "draw": 4,
+        "draw": 5,
         "lose": 8,
         "goals": {
-          "for": 13,
-          "against": 25
+          "for": 14,
+          "against": 26
         }
       }
     },
@@ -2396,13 +2396,13 @@
       },
       "points": 4,
       "all": {
-        "played": 15,
+        "played": 16,
         "win": 1,
         "draw": 1,
-        "lose": 13,
+        "lose": 14,
         "goals": {
           "for": 4,
-          "against": 40
+          "against": 41
         }
       }
     }
@@ -2434,20 +2434,39 @@
         "name": "Kayserispor",
         "logo": "https://media.api-sports.io/football/teams/1001.png"
       },
-      "points": 37,
+      "points": 38,
       "all": {
-        "played": 18,
+        "played": 19,
         "win": 11,
-        "draw": 4,
+        "draw": 5,
         "lose": 3,
         "goals": {
-          "for": 43,
-          "against": 19
+          "for": 44,
+          "against": 20
         }
       }
     },
     {
       "rank": 3,
+      "team": {
+        "id": 7395,
+        "name": "Batman Petrolspor",
+        "logo": "https://media.api-sports.io/football/teams/7395.png"
+      },
+      "points": 36,
+      "all": {
+        "played": 19,
+        "win": 11,
+        "draw": 3,
+        "lose": 5,
+        "goals": {
+          "for": 38,
+          "against": 29
+        }
+      }
+    },
+    {
+      "rank": 4,
       "team": {
         "id": 17259,
         "name": "Iğdır FK",
@@ -2466,45 +2485,45 @@
       }
     },
     {
-      "rank": 4,
+      "rank": 5,
       "team": {
-        "id": 7395,
-        "name": "Batman Petrolspor",
-        "logo": "https://media.api-sports.io/football/teams/7395.png"
+        "id": 7402,
+        "name": "Esenler Erokspor",
+        "logo": "https://media.api-sports.io/football/teams/7402.png"
       },
       "points": 33,
       "all": {
-        "played": 18,
-        "win": 10,
-        "draw": 3,
-        "lose": 5,
-        "goals": {
-          "for": 35,
-          "against": 27
-        }
-      }
-    },
-    {
-      "rank": 5,
-      "team": {
-        "id": 3583,
-        "name": "Bodrum FK",
-        "logo": "https://media.api-sports.io/football/teams/3583.png"
-      },
-      "points": 30,
-      "all": {
-        "played": 18,
-        "win": 8,
+        "played": 19,
+        "win": 9,
         "draw": 6,
         "lose": 4,
         "goals": {
-          "for": 29,
-          "against": 18
+          "for": 35,
+          "against": 20
         }
       }
     },
     {
       "rank": 6,
+      "team": {
+        "id": 3583,
+        "name": "Bodrum FK",
+        "logo": "https://media.api-sports.io/football/teams/3583.png"
+      },
+      "points": 33,
+      "all": {
+        "played": 19,
+        "win": 9,
+        "draw": 6,
+        "lose": 4,
+        "goals": {
+          "for": 31,
+          "against": 19
+        }
+      }
+    },
+    {
+      "rank": 7,
       "team": {
         "id": 3595,
         "name": "Keçiörengücü",
@@ -2523,25 +2542,6 @@
       }
     },
     {
-      "rank": 7,
-      "team": {
-        "id": 7402,
-        "name": "Esenler Erokspor",
-        "logo": "https://media.api-sports.io/football/teams/7402.png"
-      },
-      "points": 30,
-      "all": {
-        "played": 18,
-        "win": 8,
-        "draw": 6,
-        "lose": 4,
-        "goals": {
-          "for": 27,
-          "against": 19
-        }
-      }
-    },
-    {
       "rank": 8,
       "team": {
         "id": 1005,
@@ -2550,13 +2550,13 @@
       },
       "points": 27,
       "all": {
-        "played": 18,
+        "played": 19,
         "win": 8,
         "draw": 3,
-        "lose": 7,
+        "lose": 8,
         "goals": {
-          "for": 27,
-          "against": 25
+          "for": 29,
+          "against": 28
         }
       }
     },
@@ -2569,13 +2569,13 @@
       },
       "points": 26,
       "all": {
-        "played": 18,
+        "played": 19,
         "win": 7,
         "draw": 5,
-        "lose": 6,
+        "lose": 7,
         "goals": {
-          "for": 25,
-          "against": 21
+          "for": 26,
+          "against": 23
         }
       }
     },
@@ -2683,13 +2683,13 @@
       },
       "points": 18,
       "all": {
-        "played": 18,
+        "played": 19,
         "win": 4,
         "draw": 6,
-        "lose": 8,
+        "lose": 9,
         "goals": {
-          "for": 22,
-          "against": 26
+          "for": 23,
+          "against": 34
         }
       }
     },
@@ -2776,15 +2776,15 @@
         "name": "Boluspor",
         "logo": "https://media.api-sports.io/football/teams/3569.png"
       },
-      "points": 5,
+      "points": 6,
       "all": {
-        "played": 18,
+        "played": 19,
         "win": 1,
-        "draw": 2,
+        "draw": 3,
         "lose": 15,
         "goals": {
-          "for": 10,
-          "against": 39
+          "for": 11,
+          "against": 40
         }
       }
     }
@@ -2892,11 +2892,11 @@
         "name": "FCSB",
         "logo": "https://media.api-sports.io/football/teams/559.png"
       },
-      "points": 31,
+      "points": 32,
       "all": {
-        "played": 19,
+        "played": 20,
         "win": 9,
-        "draw": 4,
+        "draw": 5,
         "lose": 6,
         "goals": {
           "for": 27,
@@ -2930,20 +2930,39 @@
         "name": "Petrolul Ploiesti",
         "logo": "https://media.api-sports.io/football/teams/2598.png"
       },
-      "points": 22,
+      "points": 25,
       "all": {
-        "played": 19,
-        "win": 9,
+        "played": 20,
+        "win": 10,
         "draw": 3,
         "lose": 7,
         "goals": {
-          "for": 21,
-          "against": 21
+          "for": 25,
+          "against": 22
         }
       }
     },
     {
       "rank": 9,
+      "team": {
+        "id": 2585,
+        "name": "Sepsi OSK Sfantu Gheorghe",
+        "logo": "https://media.api-sports.io/football/teams/2585.png"
+      },
+      "points": 24,
+      "all": {
+        "played": 20,
+        "win": 6,
+        "draw": 6,
+        "lose": 8,
+        "goals": {
+          "for": 17,
+          "against": 29
+        }
+      }
+    },
+    {
+      "rank": 10,
       "team": {
         "id": 2589,
         "name": "Uta Arad",
@@ -2958,25 +2977,6 @@
         "goals": {
           "for": 21,
           "against": 29
-        }
-      }
-    },
-    {
-      "rank": 10,
-      "team": {
-        "id": 2585,
-        "name": "Sepsi OSK Sfantu Gheorghe",
-        "logo": "https://media.api-sports.io/football/teams/2585.png"
-      },
-      "points": 21,
-      "all": {
-        "played": 19,
-        "win": 5,
-        "draw": 6,
-        "lose": 8,
-        "goals": {
-          "for": 13,
-          "against": 28
         }
       }
     },
@@ -3025,11 +3025,11 @@
         "name": "FC Botosani",
         "logo": "https://media.api-sports.io/football/teams/2581.png"
       },
-      "points": 16,
+      "points": 17,
       "all": {
-        "played": 19,
+        "played": 20,
         "win": 3,
-        "draw": 7,
+        "draw": 8,
         "lose": 9,
         "goals": {
           "for": 24,
@@ -3065,13 +3065,13 @@
       },
       "points": 10,
       "all": {
-        "played": 19,
+        "played": 20,
         "win": 2,
         "draw": 4,
-        "lose": 13,
+        "lose": 14,
         "goals": {
-          "for": 18,
-          "against": 39
+          "for": 19,
+          "against": 43
         }
       }
     },
@@ -3084,13 +3084,13 @@
       },
       "points": 10,
       "all": {
-        "played": 19,
+        "played": 20,
         "win": 2,
         "draw": 4,
-        "lose": 13,
+        "lose": 14,
         "goals": {
-          "for": 11,
-          "against": 35
+          "for": 12,
+          "against": 39
         }
       }
     }
@@ -3523,15 +3523,15 @@
         "name": "Şamaxı FK",
         "logo": "https://media.api-sports.io/football/teams/666.png"
       },
-      "points": 20,
+      "points": 21,
       "all": {
-        "played": 15,
+        "played": 16,
         "win": 5,
-        "draw": 5,
+        "draw": 6,
         "lose": 5,
         "goals": {
-          "for": 21,
-          "against": 22
+          "for": 22,
+          "against": 23
         }
       }
     },
@@ -3656,15 +3656,15 @@
         "name": "Araz",
         "logo": "https://media.api-sports.io/football/teams/11238.png"
       },
-      "points": 5,
+      "points": 6,
       "all": {
-        "played": 15,
+        "played": 16,
         "win": 0,
-        "draw": 5,
+        "draw": 6,
         "lose": 10,
         "goals": {
-          "for": 13,
-          "against": 30
+          "for": 14,
+          "against": 31
         }
       }
     }
@@ -3696,11 +3696,11 @@
         "name": "Internazionale U20",
         "logo": "https://media.api-sports.io/football/teams/24734.png"
       },
-      "points": 29,
+      "points": 30,
       "all": {
-        "played": 15,
+        "played": 16,
         "win": 8,
-        "draw": 5,
+        "draw": 6,
         "lose": 2,
         "goals": {
           "for": 30,
@@ -3710,6 +3710,25 @@
     },
     {
       "rank": 3,
+      "team": {
+        "id": 24732,
+        "name": "Genoa U20",
+        "logo": "https://media.api-sports.io/football/teams/24732.png"
+      },
+      "points": 28,
+      "all": {
+        "played": 16,
+        "win": 8,
+        "draw": 4,
+        "lose": 4,
+        "goals": {
+          "for": 34,
+          "against": 21
+        }
+      }
+    },
+    {
+      "rank": 4,
       "team": {
         "id": 26437,
         "name": "Parma U20",
@@ -3728,7 +3747,7 @@
       }
     },
     {
-      "rank": 4,
+      "rank": 5,
       "team": {
         "id": 24736,
         "name": "Lecce U20",
@@ -3747,36 +3766,36 @@
       }
     },
     {
-      "rank": 5,
+      "rank": 6,
       "team": {
-        "id": 24732,
-        "name": "Genoa U20",
-        "logo": "https://media.api-sports.io/football/teams/24732.png"
+        "id": 24726,
+        "name": "Bologna U20",
+        "logo": "https://media.api-sports.io/football/teams/24726.png"
       },
       "points": 25,
       "all": {
-        "played": 15,
-        "win": 7,
-        "draw": 4,
-        "lose": 4,
+        "played": 16,
+        "win": 8,
+        "draw": 1,
+        "lose": 7,
         "goals": {
-          "for": 31,
-          "against": 19
+          "for": 38,
+          "against": 35
         }
       }
     },
     {
-      "rank": 6,
+      "rank": 7,
       "team": {
         "id": 24737,
         "name": "Milan U20",
         "logo": "https://media.api-sports.io/football/teams/24737.png"
       },
-      "points": 23,
+      "points": 24,
       "all": {
-        "played": 15,
+        "played": 16,
         "win": 7,
-        "draw": 2,
+        "draw": 3,
         "lose": 6,
         "goals": {
           "for": 24,
@@ -3785,7 +3804,7 @@
       }
     },
     {
-      "rank": 7,
+      "rank": 8,
       "team": {
         "id": 24731,
         "name": "Fiorentina U20",
@@ -3800,25 +3819,6 @@
         "goals": {
           "for": 23,
           "against": 17
-        }
-      }
-    },
-    {
-      "rank": 8,
-      "team": {
-        "id": 24726,
-        "name": "Bologna U20",
-        "logo": "https://media.api-sports.io/football/teams/24726.png"
-      },
-      "points": 22,
-      "all": {
-        "played": 15,
-        "win": 7,
-        "draw": 1,
-        "lose": 7,
-        "goals": {
-          "for": 34,
-          "against": 33
         }
       }
     },
@@ -3869,13 +3869,13 @@
       },
       "points": 20,
       "all": {
-        "played": 15,
+        "played": 16,
         "win": 5,
         "draw": 5,
-        "lose": 5,
+        "lose": 6,
         "goals": {
-          "for": 20,
-          "against": 24
+          "for": 22,
+          "against": 27
         }
       }
     },
@@ -4002,13 +4002,13 @@
       },
       "points": 13,
       "all": {
-        "played": 15,
+        "played": 16,
         "win": 2,
         "draw": 7,
-        "lose": 6,
+        "lose": 7,
         "goals": {
-          "for": 13,
-          "against": 20
+          "for": 15,
+          "against": 24
         }
       }
     },
