@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T01:36:32.527Z",
+  "generatedAt": "2026-12-29T01:44:36.915Z",
   "picks": [
     {
       "fixtureId": 1593731,
@@ -10,15 +10,33 @@
       "homeTeam": "Brisbane Roar",
       "awayTeamId": 940,
       "awayTeam": "Perth Glory",
-      "expectedHome": 1.4,
-      "expectedAway": 1.069,
-      "expectedTotal": 2.469,
-      "teamGoalsHomeLambda": 1.551,
-      "teamGoalsAwayLambda": 1.189,
+      "expectedHome": 1.389,
+      "expectedAway": 1.06,
+      "expectedTotal": 2.449,
+      "teamGoalsHomeLambda": 1.538,
+      "teamGoalsAwayLambda": 1.179,
       "type": "home15",
       "label": "Brisbane Roar 1.5 Üst",
-      "prob": 0.4591,
+      "prob": 0.4548,
       "side": "home"
+    },
+    {
+      "fixtureId": 1667369,
+      "leagueId": 10,
+      "season": 2026,
+      "kickoffTs": 1798621200,
+      "homeTeamId": 19627,
+      "homeTeam": "Jordan U20",
+      "awayTeamId": 19628,
+      "awayTeam": "Lebanon U20",
+      "expectedHome": 0.845,
+      "expectedAway": 1.106,
+      "expectedTotal": 1.951,
+      "teamGoalsHomeLambda": 0.853,
+      "teamGoalsAwayLambda": 1.21,
+      "type": "doubleChance",
+      "label": "Beraberlik veya Deplasman (X2)",
+      "prob": 0.7216
     },
     {
       "fixtureId": 1576576,
@@ -304,14 +322,14 @@
       "homeTeam": "Estoril",
       "awayTeamId": 4724,
       "awayTeam": "Alverca",
-      "expectedHome": 0.968,
-      "expectedAway": 1.554,
-      "expectedTotal": 2.522,
-      "teamGoalsHomeLambda": 1.06,
-      "teamGoalsAwayLambda": 1.695,
+      "expectedHome": 0.8,
+      "expectedAway": 1.285,
+      "expectedTotal": 2.085,
+      "teamGoalsHomeLambda": 0.876,
+      "teamGoalsAwayLambda": 1.401,
       "type": "btts",
       "label": "Karşılıklı Gol Var",
-      "prob": 0.5091
+      "prob": 0.4173
     },
     {
       "fixtureId": 1576580,
