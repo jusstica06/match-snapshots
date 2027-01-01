@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T01:39:28.874Z",
+  "generatedAt": "2027-01-01T01:37:37.942Z",
   "ymd": "2027-01-02",
   "matches": [
     {
@@ -11,12 +11,12 @@
       "awayTeamId": 947,
       "homeTeam": "Sydney",
       "awayTeam": "Brisbane Roar",
-      "expectedHome": 2.016,
-      "expectedAway": 2.104,
-      "expectedTotal": 4.12,
-      "probOver25": 0.7986000000000001,
-      "probOver35": 0.61938,
-      "probBTTS": 0.7777200000000001
+      "expectedHome": 2.057,
+      "expectedAway": 2.146,
+      "expectedTotal": 4.203,
+      "probOver25": 0.8091800000000001,
+      "probOver35": 0.63454,
+      "probBTTS": 0.7863800000000001
     },
     {
       "fixtureId": 1550251,
@@ -147,6 +147,22 @@
       "probBTTS": 0.61128
     },
     {
+      "fixtureId": 1593735,
+      "leagueId": 188,
+      "season": 2026,
+      "kickoffTs": 1798862400000,
+      "homeTeamId": 942,
+      "awayTeamId": 946,
+      "homeTeam": "Wellington Phoenix",
+      "awayTeam": "Newcastle Jets",
+      "expectedHome": 1.57,
+      "expectedAway": 1.511,
+      "expectedTotal": 3.081,
+      "probOver25": 0.6206400000000001,
+      "probOver35": 0.40032000000000006,
+      "probBTTS": 0.6373
+    },
+    {
       "fixtureId": 1569494,
       "leagueId": 705,
       "season": 2026,
@@ -161,38 +177,6 @@
       "probOver25": 0.6159,
       "probOver35": 0.3953,
       "probBTTS": 0.62628
-    },
-    {
-      "fixtureId": 1593735,
-      "leagueId": 188,
-      "season": 2026,
-      "kickoffTs": 1798862400000,
-      "homeTeamId": 942,
-      "awayTeamId": 946,
-      "homeTeam": "Wellington Phoenix",
-      "awayTeam": "Newcastle Jets",
-      "expectedHome": 1.528,
-      "expectedAway": 1.47,
-      "expectedTotal": 2.998,
-      "probOver25": 0.60258,
-      "probOver35": 0.38122000000000006,
-      "probBTTS": 0.6232800000000001
-    },
-    {
-      "fixtureId": 1603123,
-      "leagueId": 307,
-      "season": 2026,
-      "kickoffTs": 1798907400000,
-      "homeTeamId": 2933,
-      "awayTeamId": 2928,
-      "homeTeam": "Al-Qadisiyah FC",
-      "awayTeam": "Al Khaleej Saihat",
-      "expectedHome": 1.884,
-      "expectedAway": 1.096,
-      "expectedTotal": 2.98,
-      "probOver25": 0.5985400000000001,
-      "probOver35": 0.3771,
-      "probBTTS": 0.5843400000000001
     },
     {
       "fixtureId": 1556756,
@@ -227,20 +211,20 @@
       "probBTTS": 0.6127600000000001
     },
     {
-      "fixtureId": 1603117,
+      "fixtureId": 1603123,
       "leagueId": 307,
       "season": 2026,
-      "kickoffTs": 1798901700000,
-      "homeTeamId": 26738,
-      "awayTeamId": 2940,
-      "homeTeam": "Al Diriyah",
-      "awayTeam": "Al Shabab",
-      "expectedHome": 0.865,
-      "expectedAway": 1.95,
-      "expectedTotal": 2.815,
-      "probOver25": 0.56064,
-      "probOver35": 0.33894,
-      "probBTTS": 0.51558
+      "kickoffTs": 1798907400000,
+      "homeTeamId": 2933,
+      "awayTeamId": 2928,
+      "homeTeam": "Al-Qadisiyah FC",
+      "awayTeam": "Al Khaleej Saihat",
+      "expectedHome": 1.845,
+      "expectedAway": 1.073,
+      "expectedTotal": 2.918,
+      "probOver25": 0.5845800000000001,
+      "probOver35": 0.36275999999999997,
+      "probBTTS": 0.5738000000000001
     },
     {
       "fixtureId": 1557549,
@@ -257,6 +241,22 @@
       "probOver25": 0.5544800000000001,
       "probOver35": 0.33292,
       "probBTTS": 0.58606
+    },
+    {
+      "fixtureId": 1603117,
+      "leagueId": 307,
+      "season": 2026,
+      "kickoffTs": 1798901700000,
+      "homeTeamId": 26738,
+      "awayTeamId": 2940,
+      "homeTeam": "Al Diriyah",
+      "awayTeam": "Al Shabab",
+      "expectedHome": 0.845,
+      "expectedAway": 1.906,
+      "expectedTotal": 2.751,
+      "probOver25": 0.5453800000000001,
+      "probOver35": 0.32416,
+      "probBTTS": 0.50456
     },
     {
       "fixtureId": 1557547,
@@ -355,22 +355,6 @@
       "probBTTS": 0.44708000000000003
     },
     {
-      "fixtureId": 1603119,
-      "leagueId": 307,
-      "season": 2026,
-      "kickoffTs": 1798896600000,
-      "homeTeamId": 2930,
-      "awayTeamId": 10511,
-      "homeTeam": "Al-Faisaly FC",
-      "awayTeam": "Al Riyadh",
-      "expectedHome": 2.018,
-      "expectedAway": 0.445,
-      "expectedTotal": 2.463,
-      "probOver25": 0.47292,
-      "probOver35": 0.25836,
-      "probBTTS": 0.32576
-    },
-    {
       "fixtureId": 1569501,
       "leagueId": 705,
       "season": 2026,
@@ -401,6 +385,22 @@
       "probOver25": 0.45978,
       "probOver35": 0.24724000000000002,
       "probBTTS": 0.50268
+    },
+    {
+      "fixtureId": 1603119,
+      "leagueId": 307,
+      "season": 2026,
+      "kickoffTs": 1798896600000,
+      "homeTeamId": 2930,
+      "awayTeamId": 10511,
+      "homeTeam": "Al-Faisaly FC",
+      "awayTeam": "Al Riyadh",
+      "expectedHome": 1.967,
+      "expectedAway": 0.433,
+      "expectedTotal": 2.4,
+      "probOver25": 0.45632000000000006,
+      "probOver35": 0.24436000000000002,
+      "probBTTS": 0.31646
     },
     {
       "fixtureId": 1557555,
@@ -781,12 +781,12 @@
       "awayTeamId": 947,
       "homeTeam": "Sydney",
       "awayTeam": "Brisbane Roar",
-      "expectedHome": 2.016,
-      "expectedAway": 2.104,
-      "expectedTotal": 4.12,
-      "probOver25": 0.7986000000000001,
-      "probOver35": 0.61938,
-      "probBTTS": 0.7777200000000001
+      "expectedHome": 2.057,
+      "expectedAway": 2.146,
+      "expectedTotal": 4.203,
+      "probOver25": 0.8091800000000001,
+      "probOver35": 0.63454,
+      "probBTTS": 0.7863800000000001
     },
     {
       "fixtureId": 1550251,
@@ -917,6 +917,22 @@
       "probBTTS": 0.61128
     },
     {
+      "fixtureId": 1593735,
+      "leagueId": 188,
+      "season": 2026,
+      "kickoffTs": 1798862400000,
+      "homeTeamId": 942,
+      "awayTeamId": 946,
+      "homeTeam": "Wellington Phoenix",
+      "awayTeam": "Newcastle Jets",
+      "expectedHome": 1.57,
+      "expectedAway": 1.511,
+      "expectedTotal": 3.081,
+      "probOver25": 0.6206400000000001,
+      "probOver35": 0.40032000000000006,
+      "probBTTS": 0.6373
+    },
+    {
       "fixtureId": 1569494,
       "leagueId": 705,
       "season": 2026,
@@ -931,38 +947,6 @@
       "probOver25": 0.6159,
       "probOver35": 0.3953,
       "probBTTS": 0.62628
-    },
-    {
-      "fixtureId": 1593735,
-      "leagueId": 188,
-      "season": 2026,
-      "kickoffTs": 1798862400000,
-      "homeTeamId": 942,
-      "awayTeamId": 946,
-      "homeTeam": "Wellington Phoenix",
-      "awayTeam": "Newcastle Jets",
-      "expectedHome": 1.528,
-      "expectedAway": 1.47,
-      "expectedTotal": 2.998,
-      "probOver25": 0.60258,
-      "probOver35": 0.38122000000000006,
-      "probBTTS": 0.6232800000000001
-    },
-    {
-      "fixtureId": 1603123,
-      "leagueId": 307,
-      "season": 2026,
-      "kickoffTs": 1798907400000,
-      "homeTeamId": 2933,
-      "awayTeamId": 2928,
-      "homeTeam": "Al-Qadisiyah FC",
-      "awayTeam": "Al Khaleej Saihat",
-      "expectedHome": 1.884,
-      "expectedAway": 1.096,
-      "expectedTotal": 2.98,
-      "probOver25": 0.5985400000000001,
-      "probOver35": 0.3771,
-      "probBTTS": 0.5843400000000001
     },
     {
       "fixtureId": 1556756,
@@ -997,20 +981,20 @@
       "probBTTS": 0.6127600000000001
     },
     {
-      "fixtureId": 1603117,
+      "fixtureId": 1603123,
       "leagueId": 307,
       "season": 2026,
-      "kickoffTs": 1798901700000,
-      "homeTeamId": 26738,
-      "awayTeamId": 2940,
-      "homeTeam": "Al Diriyah",
-      "awayTeam": "Al Shabab",
-      "expectedHome": 0.865,
-      "expectedAway": 1.95,
-      "expectedTotal": 2.815,
-      "probOver25": 0.56064,
-      "probOver35": 0.33894,
-      "probBTTS": 0.51558
+      "kickoffTs": 1798907400000,
+      "homeTeamId": 2933,
+      "awayTeamId": 2928,
+      "homeTeam": "Al-Qadisiyah FC",
+      "awayTeam": "Al Khaleej Saihat",
+      "expectedHome": 1.845,
+      "expectedAway": 1.073,
+      "expectedTotal": 2.918,
+      "probOver25": 0.5845800000000001,
+      "probOver35": 0.36275999999999997,
+      "probBTTS": 0.5738000000000001
     },
     {
       "fixtureId": 1557549,
@@ -1039,12 +1023,12 @@
       "awayTeamId": 947,
       "homeTeam": "Sydney",
       "awayTeam": "Brisbane Roar",
-      "expectedHome": 2.016,
-      "expectedAway": 2.104,
-      "expectedTotal": 4.12,
-      "probOver25": 0.7986000000000001,
-      "probOver35": 0.61938,
-      "probBTTS": 0.7777200000000001
+      "expectedHome": 2.057,
+      "expectedAway": 2.146,
+      "expectedTotal": 4.203,
+      "probOver25": 0.8091800000000001,
+      "probOver35": 0.63454,
+      "probBTTS": 0.7863800000000001
     },
     {
       "fixtureId": 1550251,
@@ -1111,6 +1095,22 @@
       "probBTTS": 0.65678
     },
     {
+      "fixtureId": 1593735,
+      "leagueId": 188,
+      "season": 2026,
+      "kickoffTs": 1798862400000,
+      "homeTeamId": 942,
+      "awayTeamId": 946,
+      "homeTeam": "Wellington Phoenix",
+      "awayTeam": "Newcastle Jets",
+      "expectedHome": 1.57,
+      "expectedAway": 1.511,
+      "expectedTotal": 3.081,
+      "probOver25": 0.6206400000000001,
+      "probOver35": 0.40032000000000006,
+      "probBTTS": 0.6373
+    },
+    {
       "fixtureId": 1569494,
       "leagueId": 705,
       "season": 2026,
@@ -1125,22 +1125,6 @@
       "probOver25": 0.6159,
       "probOver35": 0.3953,
       "probBTTS": 0.62628
-    },
-    {
-      "fixtureId": 1593735,
-      "leagueId": 188,
-      "season": 2026,
-      "kickoffTs": 1798862400000,
-      "homeTeamId": 942,
-      "awayTeamId": 946,
-      "homeTeam": "Wellington Phoenix",
-      "awayTeam": "Newcastle Jets",
-      "expectedHome": 1.528,
-      "expectedAway": 1.47,
-      "expectedTotal": 2.998,
-      "probOver25": 0.60258,
-      "probOver35": 0.38122000000000006,
-      "probBTTS": 0.6232800000000001
     },
     {
       "fixtureId": 1570509,
@@ -1231,12 +1215,12 @@
       "awayTeamId": 2928,
       "homeTeam": "Al-Qadisiyah FC",
       "awayTeam": "Al Khaleej Saihat",
-      "expectedHome": 1.884,
-      "expectedAway": 1.096,
-      "expectedTotal": 2.98,
-      "probOver25": 0.5985400000000001,
-      "probOver35": 0.3771,
-      "probBTTS": 0.5843400000000001
+      "expectedHome": 1.845,
+      "expectedAway": 1.073,
+      "expectedTotal": 2.918,
+      "probOver25": 0.5845800000000001,
+      "probOver35": 0.36275999999999997,
+      "probBTTS": 0.5738000000000001
     },
     {
       "fixtureId": 1556754,
